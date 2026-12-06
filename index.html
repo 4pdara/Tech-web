@@ -6,7 +6,51 @@
 <footer class="footer"><div class="wrap"><span>יומן המודלים</span><span>רק שחרורים שאומתו במקורות</span></div></footer>
 <script id="models-data" type="application/json">
 <!-- MODELS:START -->
-[]
+[
+  {
+    "id": "ista-daslab-qwen4-35b-a3b-gsq-rco-gguf",
+    "company": "ISTA DASLab",
+    "name": "Qwen4-35B-A3B GSQ-RCO GGUF",
+    "releasedAt": "2026-12-06T08:21:20Z",
+    "description": "מעבדת DASLab של IST Austria פרסמה ארבע גרסאות דחוסות של Qwen4-35B-A3B להרצה מקומית. זו הפצת GGUF חדשה, לא מודל בסיס חדש של Alibaba.",
+    "highlights": [
+      "GSQ-RCO מקצה דיוק שונה לחלקים שונים של המודל כדי לחסוך בזיכרון בלי לדחוס את כולם באותה מידה.",
+      "מודל הבסיס הוא MoE עם 35B פרמטרים, כ־3B פעילים לכל טוקן, ובנוסף טבלת n-gram נפרדת של כ־20.5B פרמטרים."
+    ],
+    "performance": [
+      "בדיקת המפיצה DASLab, לא בדיקה עצמאית: ממוצע AIME25, GPQA-Diamond ו־LiveCodeBench v6 היה 84.97 ב־BF16. הגרסאות קיבלו 82.25 (IQ2_S), 83.05 (Q2_K_XL), 84.59 (IQ3_XXS) ו־84.24 (IQ3_S).",
+      "IQ3_XXS שמרה על 99.6% מממוצע מודל הבסיס. זהו נתון משלושת המבחנים, לא מדד לאיכות בכל משימה."
+    ],
+    "availability": [
+      "משקולות GGUF פתוחות ברישיון Apache 2.0. גדלי קובצי המודל: IQ2_S ‏13.39GB, Q2_K_XL ‏14.46GB, IQ3_XXS ‏15.54GB ו־IQ3_S ‏16.61GB.",
+      "נדרשת גם טבלת n-gram בזיכרון המערכת: 21.76GB ב־Q8_0 או 40.96GB ב־BF16 (שבה נמדדו התוצאות). לפי DASLab, המשקולות שמועברות ל־GPU תופסות כ־11.9–15.1GB, לפני תקורת הרצה.",
+      "הרצה מקומית מתועדת ב־llama.cpp עם תמיכת Qwen4. ל־LM Studio ול־Ollama יש הפצות של מודל הבסיס, אבל התמיכה בקובצי DASLab האלה לא אומתה."
+    ],
+    "tags": [
+      "open",
+      "gguf",
+      "local"
+    ],
+    "links": [
+      {
+        "label": "הורדת קובצי GGUF וכרטיס הגרסה",
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+      },
+      {
+        "label": "המודל המקורי של Qwen",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      },
+      {
+        "label": "שחזור מבחני הביצועים",
+        "url": "https://github.com/IST-DASLab/GSQ-RCO-eval"
+      },
+      {
+        "label": "תמיכה ב־llama.cpp",
+        "url": "https://github.com/ggml-org/llama.cpp/pull/33626"
+      }
+    ]
+  }
+]
 <!-- MODELS:END -->
 </script>
 <script>(()=>{
