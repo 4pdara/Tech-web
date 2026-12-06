@@ -119,6 +119,534 @@
         }
       }
     ]
+  },
+  {
+    "id": "qwen-qwen4-35b-a3b",
+    "company": "Alibaba Qwen",
+    "name": "Qwen4-35B-A3B",
+    "releasedAt": "2026-12-04",
+    "description": "מודל הבסיס של Qwen4, להבנת תמונות ווידאו, תכנות ושימוש בכלים. זהו השחרור המקורי, בנפרד מגרסאות הכימות של DASLab.",
+    "highlights": [
+      "MoE: מודל ליבה עם 35B פרמטרים וכ-3B פעילים לטוקן; לצדו טבלת n-gram נפרדת של כ-20B פרמטרים.",
+      "חלון הקשר מקורי של 1,048,576 טוקנים לפי כרטיס המודל, וקלט טקסט, תמונה ווידאו."
+    ],
+    "performance": [
+      "Artificial Analysis: ציון 25 ב-Intelligence Index v5.0.2 ברמת xhigh, לעומת 20 ל-Qwen3.8-27B באותה רמת חשיבה. אלה מדידות למודלי הבסיס, לא לקובצי GGUF."
+    ],
+    "availability": [
+      "משקולות Apache 2.0 להורדה. יש GGUF של ggml-org ל-llama.cpp, וכן הפצות נפרדות ב-Ollama וב-LM Studio. הפורמט והחומרה משפיעים על גודל הקבצים והזיכרון הנדרש."
+    ],
+    "tags": [
+      "open",
+      "gguf",
+      "local",
+      "vision",
+      "agents"
+    ],
+    "links": [
+      {
+        "label": "משקולות וכרטיס המודל",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      },
+      {
+        "label": "רשומת השחרור הרשמית",
+        "url": "https://github.com/QwenLM/Qwen4"
+      },
+      {
+        "label": "GGUF של ggml-org",
+        "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF"
+      },
+      {
+        "label": "Ollama",
+        "url": "https://ollama.com/library/qwen4"
+      },
+      {
+        "label": "LM Studio",
+        "url": "https://lmstudio.ai/models/qwen/qwen4-35b-a3b"
+      }
+    ],
+    "benchmarks": [
+      {
+        "title": "בדיקה עצמאית: מודלי הבסיס",
+        "sourceLabel": "Artificial Analysis · Qwen4",
+        "sourceUrl": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+        "note": "אותה גרסת מדד, מאמץ xhigh. הנתונים נבדקו ב-6.12.2026.",
+        "max": 30,
+        "unit": "נקודות מדד",
+        "variants": [
+          "Qwen4 35B A3B",
+          "Qwen3.8 27B"
+        ],
+        "metrics": [
+          {
+            "name": "Intelligence Index v5.0.2",
+            "scores": [
+              25,
+              20
+            ]
+          }
+        ],
+        "reference": {
+          "label": "Artificial Analysis · Qwen3.8",
+          "url": "https://artificialanalysis.ai/models/qwen3-8-27b"
+        }
+      }
+    ]
+  },
+  {
+    "id": "amazon-chronos-3",
+    "company": "Amazon Science",
+    "name": "Chronos-3",
+    "releasedAt": "2026-12-04",
+    "description": "משפחת מודלים לחיזוי סדרות זמן, שמאפשרת להוסיף לתחזית גם הקשר בטקסט, למשל שינוי בלוח השנה.",
+    "highlights": [
+      "חיזוי ללא אימון נוסף, מסדרה אחת או מספר סדרות, עם אפשרות להוסיף משתנים מסבירים.",
+      "חמישה גדלים: Tiny ‏25M, Mini ‏46M, Small ‏156M, Base ‏473M ו-Large ‏1.5B."
+    ],
+    "performance": [
+      "מדידות Amazon: ב-GIFT-Eval, ציון שיפור של 56.9% ל-Large ו-53.8% ל-Tiny מול קו בסיס עונתי פשוט. Chronos-2 השיג 51.5% באותה טבלה."
+    ],
+    "availability": [
+      "משקולות Apache 2.0; הרצה מקומית דרך chronos-forecasting. Amazon מייעדת את Large ל-GPU. תרגום ההנחיה בדוגמת Bedrock דורש חיבור והרשאות, בניגוד לחיזוי הרגיל.",
+      "לא אומתו קובצי GGUF או תמיכה ב-llama.cpp, ‏LM Studio או Ollama."
+    ],
+    "tags": [
+      "open",
+      "local"
+    ],
+    "links": [
+      {
+        "label": "הכרזת Amazon Science",
+        "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+      },
+      {
+        "label": "שחרור v3.0.0",
+        "url": "https://github.com/amazon-science/chronos-forecasting/releases/tag/v3.0.0"
+      },
+      {
+        "label": "כרטיס מודל וטבלת בדיקות",
+        "url": "https://huggingface.co/amazon/chronos-3-base"
+      }
+    ],
+    "benchmarks": [
+      {
+        "title": "בדיקות המפתחת מול Chronos-2",
+        "sourceLabel": "Amazon · טבלת הבדיקות",
+        "sourceUrl": "https://huggingface.co/amazon/chronos-3-base#benchmark-results",
+        "note": "שיפור בחיזוי הסתברותי ביחס לקו בסיס עונתי פשוט. גבוה יותר עדיף.",
+        "max": 60,
+        "unit": "%",
+        "variants": [
+          "Large",
+          "Base",
+          "Small",
+          "Mini",
+          "Tiny",
+          "Chronos-2"
+        ],
+        "metrics": [
+          {
+            "name": "GIFT-Eval",
+            "scores": [
+              56.9,
+              56.4,
+              55.9,
+              54.9,
+              53.8,
+              51.5
+            ]
+          },
+          {
+            "name": "fev-bench",
+            "scores": [
+              53.5,
+              53.1,
+              52.6,
+              51.2,
+              49.9,
+              47.3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "minimax-m4",
+    "company": "MiniMax",
+    "name": "MiniMax-M4",
+    "releasedAt": "2026-12-04",
+    "description": "מודל רב-אופני למשימות תכנות ארוכות, ניתוח תמונות והפעלת סוכנים. התאריך הוא תאריך ההכרזה ברשימת החברה.",
+    "highlights": [
+      "MoE עם 2.74T פרמטרים בסך הכול ו-66B פעילים לטוקן; חלון הקשר מדווח של מיליון טוקנים.",
+      "הדוח הטכני מתאר שימוש בחומרת Ascend ובהעברת חלק מזיכרון ההרצה ל-SSD."
+    ],
+    "performance": [
+      "Artificial Analysis מדדה 47 נקודות ב-Intelligence Index v5.0.2 לגרסה שבדקה."
+    ],
+    "availability": [
+      "גישה דרך API של MiniMax. הדוח מתאר את המודל כ-open-weight, אך לא אומתו כאן קובצי משקולות זמינים ורישיון לשימוש מקומי.",
+      "לא אומתו קובצי GGUF או תמיכה ב-llama.cpp, ‏LM Studio או Ollama."
+    ],
+    "tags": [
+      "vision",
+      "agents"
+    ],
+    "links": [
+      {
+        "label": "הכרזת MiniMax",
+        "url": "https://www.minimax.io/blog/m4"
+      },
+      {
+        "label": "הדוח הטכני",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/minimax-m4"
+      }
+    ],
+    "benchmarks": [
+      {
+        "title": "מדידה עצמאית של גרסת ה-API",
+        "sourceLabel": "Artificial Analysis",
+        "sourceUrl": "https://artificialanalysis.ai/models/minimax-m4",
+        "note": "נבדק ב-6.12.2026. זהו ציון מדד, לא אחוז ולא מדידה של משקולות מקומיות.",
+        "max": 60,
+        "unit": "נקודות מדד",
+        "variants": [
+          "MiniMax-M4"
+        ],
+        "metrics": [
+          {
+            "name": "Intelligence Index v5.0.2",
+            "scores": [
+              47
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ai2-molmo-3",
+    "company": "Ai2",
+    "name": "Molmo 3 (4B / 8B)",
+    "releasedAt": "2026-12-03",
+    "description": "מודלי ראייה פתוחים שמנסים להבין לא רק מה מופיע בתמונה, אלא גם איפה הוא נמצא במרחב.",
+    "highlights": [
+      "גרסאות 4B ו-8B משלבות הצבעה, סגמנטציה, הבנת עומק וזיהוי נקודות מזוויות צילום שונות.",
+      "Ai2 פרסמה גם את קוד האימון ואת נתוני האימון."
+    ],
+    "performance": [
+      "בבדיקות שערכה Ai2, המשפחה הובילה בין המודלים שנבדקו במשימות הצבעה מרובת זוויות בתלת-ממד. אין להסיק מזה על כל משימת ראייה."
+    ],
+    "availability": [
+      "משקולות Apache 2.0 והוראות Transformers להרצה מקומית. Ai2 מציינת בנפרד מגבלות שימוש של חלק ממקורות נתוני האימון.",
+      "לא אומתו קובצי GGUF או תמיכה ב-llama.cpp, ‏LM Studio או Ollama."
+    ],
+    "tags": [
+      "open",
+      "local",
+      "vision"
+    ],
+    "links": [
+      {
+        "label": "הכרזה והערכת Ai2",
+        "url": "https://allenai.org/blog/molmo3"
+      },
+      {
+        "label": "משקולות 4B",
+        "url": "https://huggingface.co/allenai/Molmo3-4B"
+      },
+      {
+        "label": "משקולות 8B",
+        "url": "https://huggingface.co/allenai/Molmo3-8B"
+      }
+    ]
+  },
+  {
+    "id": "bfl-flux-3-1-image",
+    "company": "Black Forest Labs",
+    "name": "FLUX 3.1 Image (Fast / Quality)",
+    "releasedAt": "2026-12-03",
+    "description": "מודל יצירה ועריכת תמונות עם שני מצבי עבודה: Fast למהירות ו-Quality כשחשובים הפרטים והעקביות.",
+    "highlights": [
+      "עריכה באמצעות מסכה מאפשרת לבחור אזור לשינוי. שני המצבים תומכים גם ביצירת תמונות מטקסט."
+    ],
+    "performance": [
+      "ב-AA-Image-Editing v2.1 העצמאי: Quality קיבל 1,171 ו-Fast קיבל 1,163 נקודות Elo. טווחי האי-ודאות של שני המצבים חופפים."
+    ],
+    "availability": [
+      "ב-Image Studio וב-API של BFL; החברה מציעה מסלול רישוי נפרד לארגונים, אך אין משקולות ציבוריות מאומתות לגרסה הזו.",
+      "לא אומתו קובצי GGUF או תמיכה ב-llama.cpp, ‏LM Studio או Ollama."
+    ],
+    "tags": [
+      "vision"
+    ],
+    "links": [
+      {
+        "label": "הודעת BFL",
+        "url": "https://bfl.ai/blog/flux-3-1"
+      },
+      {
+        "label": "מבחן העריכה של Artificial Analysis",
+        "url": "https://artificialanalysis.ai/image/leaderboard/editing/"
+      }
+    ],
+    "benchmarks": [
+      {
+        "title": "בדיקה עצמאית: איכות עריכת תמונה",
+        "sourceLabel": "Artificial Analysis · Image Editing",
+        "sourceUrl": "https://artificialanalysis.ai/image/leaderboard/editing/",
+        "note": "הצבעת העדפות אנושיות בזוגות. איכות: ±13 (6,266 דגימות); מהירות: ±13 (6,066 דגימות). נבדק ב-6.12.2026.",
+        "max": 1250,
+        "unit": "Elo",
+        "variants": [
+          "Quality",
+          "Fast"
+        ],
+        "metrics": [
+          {
+            "name": "AA-Image-Editing v2.1",
+            "scores": [
+              1171,
+              1163
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "upstage-solar-mini-4-5",
+    "company": "Upstage",
+    "name": "Solar Mini 4.5",
+    "releasedAt": "2026-12-03",
+    "description": "מודל קומפקטי יחסית לתכנות, משימות משרדיות ועבודה עם מסמכים ארוכים.",
+    "highlights": [
+      "MoE עם 34B פרמטרים ו-3B פעילים לטוקן.",
+      "לפי Upstage, בהפצת FP8 ארגונית אפשר להריץ אותו על NVIDIA A100 יחיד עם 80GB."
+    ],
+    "performance": [
+      "מדידות Upstage: ציון 69.9 ב-OfficeQA Pro ו-54.4 ב-JobBench. החברה התייחסה גם לתוצאה עצמאית בגרסת תצוגה מקדימה, אבל לא אומת ציון סופי תואם לשחרור."
+    ],
+    "availability": [
+      "זמין ב-API בתור solar-mini-4-5. פריסה פנימית מוצעת דרך החברה; אין הורדת משקולות פומבית שאומתה.",
+      "לא אומתו קובצי GGUF או תמיכה ב-llama.cpp, ‏LM Studio או Ollama."
+    ],
+    "tags": [
+      "agents"
+    ],
+    "links": [
+      {
+        "label": "הודעת Upstage",
+        "url": "https://www.upstage.ai/blog/en/solar-mini-4-5"
+      },
+      {
+        "label": "תיעוד API",
+        "url": "https://console.upstage.ai/docs/capabilities/generate/chat"
+      }
+    ]
+  },
+  {
+    "id": "google-gemini-4-live",
+    "company": "Google",
+    "name": "Gemini 4 Live",
+    "releasedAt": "2026-12-02",
+    "description": "מודל לשיחה קולית בזמן אמת ולסוכנים שממשיכים שיחה בזמן הפעלת כלים.",
+    "highlights": [
+      "קלט רב-אופני לשיחה, כולל וידאו וקול. תומך בהפעלת כלים בשיחה."
+    ],
+    "performance": [
+      "מדידות גוגל: תחילת שמע לאחר 0.39 שניות במבחן שפרסמה החברה. Tau Voice v2 עלה מ-65.1% ב-Gemini 3.8 Live ל-79.6% בגרסה החדשה."
+    ],
+    "availability": [
+      "הפצה ב-Gemini וב-Google AI Studio וב-Gemini Live API לפי ההכרזה; הזמינות תלויה בשירות ובחשבון.",
+      "המשקולות לא פורסמו להורדה; אין GGUF מאומת או הרצה מקומית ב-llama.cpp, ‏LM Studio ו-Ollama."
+    ],
+    "tags": [
+      "vision",
+      "agents"
+    ],
+    "links": [
+      {
+        "label": "הכרזה ומדדי גוגל",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      }
+    ]
+  },
+  {
+    "id": "google-gemini-4-live-translate",
+    "company": "Google",
+    "name": "Gemini 4 Live Translate",
+    "releasedAt": "2026-12-02",
+    "description": "מודל נפרד לתרגום דיבור לדיבור בזמן אמת, בלי להחליף אותו במודל השיחה הכללי.",
+    "highlights": [
+      "גוגל מתארת שיפור בזמן תחילת התרגום ובשימור מאפייני הדיבור."
+    ],
+    "performance": [
+      "לפי הודעת גוגל, העיכוב הראשוני בתרגום התקצר כמעט בחצי לעומת הדור הקודם. אין להחיל את נתון 0.39 שניות של Gemini 4 Live על מודל התרגום."
+    ],
+    "availability": [
+      "הפצה מדורגת ב-Google Translate, ‏Google Meet ובכלי המפתחים של גוגל, לפי השירות.",
+      "המשקולות לא פורסמו להורדה; אין GGUF מאומת או הרצה מקומית ב-llama.cpp, ‏LM Studio ו-Ollama."
+    ],
+    "tags": [],
+    "links": [
+      {
+        "label": "הודעת גוגל",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      }
+    ]
+  },
+  {
+    "id": "fish-s3-pro",
+    "company": "Fish Audio",
+    "name": "Fish Audio S3 Pro",
+    "releasedAt": "2026-12-02",
+    "description": "מודל המרת טקסט לקול לסוכנים קוליים, בדגש על הגייה נכונה של מספרים, שמות וקודים.",
+    "highlights": [
+      "68 שפות לפי המפתחת. תומך גם בהנחיות ביצוע ובדיאלוג עם כמה דוברים."
+    ],
+    "performance": [
+      "ב-Speech Arena של Artificial Analysis: ‏1,340±20 Elo על בסיס 1,037 השוואות מדווחות. זהו מדד העדפת מאזינים, לא אחוז דיוק בהגייה."
+    ],
+    "availability": [
+      "זמין ביישום Fish Audio וב-API בתור s3-pro.",
+      "המשקולות לא פורסמו להורדה; אין GGUF מאומת או הרצה מקומית ב-llama.cpp, ‏LM Studio ו-Ollama."
+    ],
+    "tags": [],
+    "links": [
+      {
+        "label": "הכרזת Fish Audio",
+        "url": "https://fish.audio/blog/fish-audio-s3-pro/"
+      },
+      {
+        "label": "Artificial Analysis Speech Arena",
+        "url": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice?tab=Leaderboard"
+      }
+    ],
+    "benchmarks": [
+      {
+        "title": "בדיקה עצמאית: העדפת מאזינים",
+        "sourceLabel": "Artificial Analysis · Speech Arena",
+        "sourceUrl": "https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice?tab=Leaderboard",
+        "note": "הצבעות עיוורות לקולות ספקים; הדירוג משתנה עם הצטברות קולות. נבדק ב-6.12.2026.",
+        "max": 1400,
+        "unit": "Elo",
+        "variants": [
+          "Qwen-Audio 3.1",
+          "Eleven v4 Turbo",
+          "Fish S3 Pro"
+        ],
+        "metrics": [
+          {
+            "name": "Provider Voice Speech Arena",
+            "scores": [
+              1353,
+              1346,
+              1340
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ibm-granite-docling-v2",
+    "company": "IBM",
+    "name": "Granite Docling V2 (2B / 500M)",
+    "releasedAt": "2026-11-30",
+    "description": "שתי גרסאות קומפקטיות שקוראות עמודי מסמך ומחזירות מבנה, לא רק טקסט שטוח.",
+    "highlights": [
+      "ממיר טבלאות, נוסחאות, סדר קריאה וקוד ל-DocLang תוך שימור פריסת העמוד.",
+      "2B מיועד לדיוק גבוה יותר; 500M לתפוקה גבוהה יותר. IBM מתארת גם גרסאות Flash בהפצות watsonx."
+    ],
+    "performance": [
+      "בדיקות IBM על H100 יחיד: ‏500M הגיע ל-18.49 עמודים בשנייה בתנאי המדידה שפורסמו. זה אינו קצב צפוי בכל חומרה או במסמך מסוים."
+    ],
+    "availability": [
+      "משקולות Apache 2.0; עבודה עם Transformers, Docling, vLLM ו-MLX-VLM בהתאם לגרסה.",
+      "לא אומתו קובצי GGUF או תמיכה ב-llama.cpp, ‏LM Studio או Ollama."
+    ],
+    "tags": [
+      "open",
+      "local",
+      "vision"
+    ],
+    "links": [
+      {
+        "label": "הכרזה ומדדים של IBM",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+      },
+      {
+        "label": "משקולות 2B",
+        "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
+      },
+      {
+        "label": "משקולות 500M",
+        "url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m"
+      }
+    ]
+  },
+  {
+    "id": "openai-gpt-6-2-astra-sol",
+    "company": "OpenAI",
+    "name": "GPT-6.2 Astra / Sol",
+    "releasedAt": "2026-11-17",
+    "description": "צמד מודלים לתכנות ולעבודה עם סוכנים. Astra מיועד למשימות מורכבות יותר; Sol ממוקד במשימות יום-יומיות.",
+    "highlights": [
+      "שני המודלים מקבלים טקסט ותמונות לפי Artificial Analysis; במסלול API ניתן לבחור את המשפחה לפי מורכבות העבודה."
+    ],
+    "performance": [
+      "Artificial Analysis מדדה 62 נקודות ל-Astra ו-57 ל-Sol, שניהם ב-Max. באותה סקירה, ממוצע למשימה במדד היה 17.8 דקות ל-Astra מול 11.6 ל-Sol."
+    ],
+    "availability": [
+      "זמינים ב-API. אופן ההפצה ב-ChatGPT וב-Codex תלוי במוצר ובגישה לחשבון.",
+      "המשקולות לא פורסמו להורדה; אין GGUF מאומת או הרצה מקומית ב-llama.cpp, ‏LM Studio ו-Ollama."
+    ],
+    "tags": [
+      "vision",
+      "agents"
+    ],
+    "links": [
+      {
+        "label": "הערות השחרור של OpenAI",
+        "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+      },
+      {
+        "label": "כרטיס המערכת",
+        "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol"
+      }
+    ],
+    "benchmarks": [
+      {
+        "title": "בדיקה עצמאית: Astra מול Sol",
+        "sourceLabel": "Artificial Analysis · Astra",
+        "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-2-astra",
+        "note": "שני המודלים במצב Max. תוצאות המדד נכונות למועד הבדיקה 6.12.2026.",
+        "max": 70,
+        "unit": "נקודות מדד",
+        "variants": [
+          "Astra (Max)",
+          "Sol (Max)"
+        ],
+        "metrics": [
+          {
+            "name": "Intelligence Index v5.0.2",
+            "scores": [
+              62,
+              57
+            ]
+          }
+        ],
+        "reference": {
+          "label": "Artificial Analysis · Sol",
+          "url": "https://artificialanalysis.ai/models/gpt-6-2-sol"
+        }
+      }
+    ]
   }
 ]
 <!-- MODELS:END -->
