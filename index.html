@@ -591,6 +591,94 @@
     ]
   },
   {
+    "id": "google-gemini-4-neon",
+    "company": "Google DeepMind",
+    "name": "Gemini 4 Neon",
+    "releasedAt": "2026-11-18",
+    "description": "מודל לתכנות מורכב, להסקה אנליטית ולעבודה עם סוכנים וכלים לאורך משימות מרובות שלבים.",
+    "highlights": [
+      "קלט טקסט, תמונה, קול ווידאו ופלט טקסט; חלון הקשר של כמיליון טוקנים לפי Artificial Analysis."
+    ],
+    "performance": [
+      "בדיקה עצמאית: 62 נקודות ב-Intelligence Index v5.0.2 ב-xhigh. בזמן ממוצע למשימת המדד, Neon לקח 26.6 דקות מול 15.6 ל-Hydrogen.",
+      "בדיקת גוגל: ב-SWE-sweep, ‏39.0% בסביבת Antigravity לעומת 12.8% בסביבת Mini-SWE. זו דוגמה להשפעת סביבת הסוכן, לא תוצאה מאותה תצורה."
+    ],
+    "availability": [
+      "גוגל פרסמה גישה ב-Gemini API, ‏Google AI Studio ובמוצרי Gemini ו-Antigravity לפי מסלול המנוי.",
+      "מודל סגור: אין משקולות ציבוריות, GGUF מאומת או הרצה מקומית ב-llama.cpp, ‏LM Studio ו-Ollama."
+    ],
+    "tags": [
+      "vision",
+      "agents"
+    ],
+    "links": [
+      {
+        "label": "הכרזת גוגל",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+      },
+      {
+        "label": "כרטיס מודל של DeepMind",
+        "url": "https://deepmind.google/models/model-cards/gemini-4-neon/"
+      },
+      {
+        "label": "מדידת Artificial Analysis · Neon",
+        "url": "https://artificialanalysis.ai/models/gemini-4-neon"
+      }
+    ],
+    "benchmarks": [
+      {
+        "title": "השוואה עצמאית: Neon מול Hydrogen",
+        "sourceLabel": "Artificial Analysis · Neon",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-neon",
+        "reference": {
+          "label": "Artificial Analysis · Hydrogen",
+          "url": "https://artificialanalysis.ai/models/gemini-4-hydrogen"
+        },
+        "note": "שני המודלים ב-xhigh אצל ספק Google. צילום מצב ל-6.12.2026; ציון מדד, לא אחוז.",
+        "max": 70,
+        "unit": "נקודות מדד",
+        "variants": [
+          "Neon (xhigh)",
+          "Hydrogen (xhigh)"
+        ],
+        "metrics": [
+          {
+            "name": "Intelligence Index v5.0.2",
+            "scores": [
+              62,
+              54
+            ]
+          }
+        ]
+      },
+      {
+        "title": "זמן ממוצע למשימה באותו מדד",
+        "sourceLabel": "Artificial Analysis · Neon",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-neon",
+        "reference": {
+          "label": "Artificial Analysis · Hydrogen",
+          "url": "https://artificialanalysis.ai/models/gemini-4-hydrogen"
+        },
+        "note": "דקות למשימה בסט הבדיקות של Artificial Analysis. נמוך יותר עדיף. אין להסיק מכאן על זמן תגובה בכל שימוש.",
+        "max": 30,
+        "unit": "דקות",
+        "variants": [
+          "Neon (xhigh)",
+          "Hydrogen (xhigh)"
+        ],
+        "metrics": [
+          {
+            "name": "Time per Intelligence Index task",
+            "scores": [
+              26.6,
+              15.6
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "openai-gpt-6-2-astra-sol",
     "company": "OpenAI",
     "name": "GPT-6.2 Astra / Sol",
@@ -645,6 +733,95 @@
           "label": "Artificial Analysis · Sol",
           "url": "https://artificialanalysis.ai/models/gpt-6-2-sol"
         }
+      }
+    ]
+  },
+  {
+    "id": "google-gemini-4-hydrogen",
+    "company": "Google DeepMind",
+    "name": "Gemini 4 Hydrogen",
+    "releasedAt": "2026-11-12",
+    "description": "מודל למשימות תכנות יום-יומיות וסוכנים, שנועד לביצוע מהיר יותר ופחות יקר מ-Neon בתרחישים שבהם לא דרושה אותה רמת ביצוע.",
+    "highlights": [
+      "חלון הקשר של מיליון טוקנים; קלט טקסט, תמונה, קול ווידאו ופלט טקסט.",
+      "גוגל מציגה אותו גם כמבצע משימות בסביבת Antigravity לצד מודל כבד יותר."
+    ],
+    "performance": [
+      "בדיקה עצמאית: 54 נקודות ב-Intelligence Index v5.0.2 ב-xhigh, לעומת 62 ל-Neon. זמן ממוצע למשימה היה 15.6 דקות מול 26.6 ל-Neon.",
+      "בדיקת גוגל: 57% ב-Terminal-Bench 4.1 ברמת high לעומת 18.2% ל-Gemini 3.8 Flash לפי ההכרזה."
+    ],
+    "availability": [
+      "גוגל פרסמה גישה דרך Gemini API, ‏AI Studio, אפליקציית Gemini ומוצרים נוספים; הזמינות תלויה בשירות.",
+      "מודל סגור: אין משקולות ציבוריות, GGUF מאומת או הרצה מקומית ב-llama.cpp, ‏LM Studio ו-Ollama."
+    ],
+    "tags": [
+      "vision",
+      "agents"
+    ],
+    "links": [
+      {
+        "label": "הכרזת גוגל",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+      },
+      {
+        "label": "כרטיס מודל של DeepMind",
+        "url": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/"
+      },
+      {
+        "label": "מדידת Artificial Analysis · Hydrogen",
+        "url": "https://artificialanalysis.ai/models/gemini-4-hydrogen"
+      }
+    ],
+    "benchmarks": [
+      {
+        "title": "השוואה עצמאית: Neon מול Hydrogen",
+        "sourceLabel": "Artificial Analysis · Hydrogen",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-hydrogen",
+        "reference": {
+          "label": "Artificial Analysis · Neon",
+          "url": "https://artificialanalysis.ai/models/gemini-4-neon"
+        },
+        "note": "שני המודלים ב-xhigh אצל ספק Google. צילום מצב ל-6.12.2026; ציון מדד, לא אחוז.",
+        "max": 70,
+        "unit": "נקודות מדד",
+        "variants": [
+          "Neon (xhigh)",
+          "Hydrogen (xhigh)"
+        ],
+        "metrics": [
+          {
+            "name": "Intelligence Index v5.0.2",
+            "scores": [
+              62,
+              54
+            ]
+          }
+        ]
+      },
+      {
+        "title": "זמן ממוצע למשימה באותו מדד",
+        "sourceLabel": "Artificial Analysis · Hydrogen",
+        "sourceUrl": "https://artificialanalysis.ai/models/gemini-4-hydrogen",
+        "reference": {
+          "label": "Artificial Analysis · Neon",
+          "url": "https://artificialanalysis.ai/models/gemini-4-neon"
+        },
+        "note": "דקות למשימה בסט הבדיקות של Artificial Analysis. נמוך יותר עדיף. אין להסיק מכאן על זמן תגובה בכל שימוש.",
+        "max": 30,
+        "unit": "דקות",
+        "variants": [
+          "Neon (xhigh)",
+          "Hydrogen (xhigh)"
+        ],
+        "metrics": [
+          {
+            "name": "Time per Intelligence Index task",
+            "scores": [
+              26.6,
+              15.6
+            ]
+          }
+        ]
       }
     ]
   }
