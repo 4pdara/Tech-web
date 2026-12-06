@@ -26,3 +26,18 @@
 .model-details{border-block-start:1px solid var(--rule)}.model-details summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;padding:8px 14px;min-height:44px;background:#faf9f7;color:var(--brand);font-size:.88rem;font-weight:800;list-style:none;gap:5px}.model-details summary::-webkit-details-marker{display:none}.model-details summary::after{content:"+";font-size:1.16rem;line-height:1}.model-details[open] summary::after{content:"−"}.model-details .hide-model,.model-details[open] .show-model{display:none}.model-details[open] .hide-model{display:inline}.model-detail-body{padding:0 14px 13px}.model-entry:target{border-color:var(--orange);box-shadow:0 0 0 1px var(--orange)}
 @media(max-width:760px){.model-feed{grid-template-columns:1fr;gap:10px}.model-lead{grid-template-columns:96px minmax(0,1fr)}}
 @media(max-width:380px){.model-lead{padding:9px;gap:8px;grid-template-columns:74px minmax(0,1fr)}.model-teaser{font-size:.87rem}}
+
+.mobile-dock{display:none}
+@media (max-width:760px){
+ html{scroll-padding-block-end:calc(74px + env(safe-area-inset-bottom,0px))}
+ body{padding-block-end:calc(68px + env(safe-area-inset-bottom,0px));min-width:0}
+ .wrap{width:calc(100% - 28px);max-width:calc(100% - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px) - 24px)}
+ .masthead nav{display:none}.masthead-inner{min-height:58px;justify-content:flex-end}.brand{font-size:1.8rem}
+ .mobile-dock{position:fixed;z-index:20;inset:auto 0 0;display:block;padding:4px max(9px,env(safe-area-inset-right,0px)) calc(4px + env(safe-area-inset-bottom,0px)) max(9px,env(safe-area-inset-left,0px));background:#fff;border-block-start:1px solid #dedbd7;box-shadow:0 -3px 18px #17191b16}
+ .mobile-dock-inner{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;max-width:530px;margin-inline:auto}
+ .mobile-dock a{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;color:#40454c;border-radius:8px;text-align:center;text-decoration:none;font-size:.78rem;line-height:1.2;font-weight:800;padding:3px;-webkit-tap-highlight-color:transparent}
+ .mobile-dock a[aria-current=page]{background:#fbeddf;color:#8e320f}
+ .mobile-dock a:focus-visible{outline-offset:0;outline-width:2px}
+ .mobile-dock svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+ #search,#news-filter{scroll-margin-block-start:10px;font-size:16px}
+}
