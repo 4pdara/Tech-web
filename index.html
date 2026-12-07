@@ -11,22 +11,25 @@
     "description": "מעבדת DASLab של IST Austria פרסמה ארבע גרסאות דחוסות של Qwen4-35B-A3B להרצה מקומית. זו הפצת GGUF חדשה, לא מודל בסיס חדש של Alibaba.",
     "highlights": [
       "GSQ-RCO מקצה דיוק שונה לחלקים שונים של המודל כדי לחסוך בזיכרון בלי לדחוס את כולם באותה מידה.",
-      "מודל הבסיס הוא MoE עם 35B פרמטרים, כ־3B פעילים לכל טוקן, ובנוסף טבלת n-gram נפרדת של כ־20.5B פרמטרים."
+      "מודל הבסיס הוא MoE עם 35B פרמטרים, כ־3B פעילים לכל טוקן, ובנוסף טבלת n-gram נפרדת של כ־20.5B פרמטרים.",
+      "עדכון מ-6.12.2026: קובץ מקרן ראייה BF16 בנפח 0.90GB מוסיף קלט תמונות לארבע גרסאות הכימות ב-llama.cpp."
     ],
     "performance": [
-      "בדיקת המפיצה DASLab, לא בדיקה עצמאית: ממוצע AIME25, GPQA-Diamond ו־LiveCodeBench v6 היה 84.97 ב־BF16. הגרסאות קיבלו 82.25 (IQ2_S), 83.05 (Q2_K_XL), 84.59 (IQ3_XXS) ו־84.24 (IQ3_S).",
-      "IQ3_XXS שמרה על 99.6% מממוצע מודל הבסיס. זהו נתון משלושת המבחנים, לא מדד לאיכות בכל משימה.",
+      "עדכון בדיקות DASLab (המפיצה), xhigh: לאחר הרחבה לחמישה מבחנים, הממוצעים הם 75.91 ל-BF16, ‏72.31 ל-IQ2_S, ‏72.88 ל-Q2_K_XL, ‏76.08 ל-IQ3_XXS ו-74.67 ל-IQ3_S. זה אינו אותו ממוצע שפורסם תחילה בשלושה מבחנים.",
+      "Terminal-Bench 2.1 ו-DeepSWE הורצו עם זרע יחיד; היתרון הקטן של IQ3_XXS בממוצע אינו ראיה ליתרון כללי. לא פורסם בכרטיס זה מדד עצמאי לגרסאות הכימות או ציון לקלט תמונות.",
       "בדיקה עצמאית למודל הבסיס בלבד: Artificial Analysis נתנה ל-Qwen4 ציון 25 לעומת 20 ל-Qwen3.8-27B במדד Intelligence Index v5.0.2. שתי התוצאות ב-xhigh."
     ],
     "availability": [
       "משקולות GGUF פתוחות ברישיון Apache 2.0. גדלי קובצי המודל: IQ2_S ‏13.39GB, Q2_K_XL ‏14.46GB, IQ3_XXS ‏15.54GB ו־IQ3_S ‏16.61GB.",
       "נדרש גם קובץ n-gram: ‏21.76GB ב-Q8_0 או ‏40.96GB ב-BF16, שבה נמדדו התוצאות. ב-llama.cpp הקובץ ממופה מהדיסק כברירת מחדל ואינו נטען ל-VRAM. משקולות ה-GPU תופסות כ-11.9 עד 15.1GB לפני תקורת ההרצה.",
-      "הרצה מקומית מתועדת ב־llama.cpp עם תמיכת Qwen4. ל־LM Studio ול־Ollama יש הפצות של מודל הבסיס, אבל התמיכה בקובצי DASLab האלה לא אומתה."
+      "הרצה מקומית מתועדת ב־llama.cpp עם תמיכת Qwen4. ל־LM Studio ול־Ollama יש הפצות של מודל הבסיס, אבל התמיכה בקובצי DASLab האלה לא אומתה.",
+      "לקלט תמונות מוסיפים את קובץ ה-vision projector הנפרד. לא אומתה עבור גרסאות אלה תמיכת תמונות ב-LM Studio או Ollama."
     ],
     "tags": [
       "open",
       "gguf",
-      "local"
+      "local",
+      "vision"
     ],
     "links": [
       {
@@ -44,13 +47,17 @@
       {
         "label": "תמיכה ב־llama.cpp",
         "url": "https://github.com/ggml-org/llama.cpp/pull/33626"
+      },
+      {
+        "label": "קובץ הראייה והוראות המפיצה",
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF#images"
       }
     ],
     "benchmarks": [
       {
         "sourceLabel": "בדיקות של DASLab, מפתחת גרסאות ה-GGUF",
         "sourceUrl": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF#results",
-        "note": "גבוה יותר עדיף. הבדיקות נערכו עם טבלת n-gram ב-BF16 וברמת חשיבה xhigh. AIME25 הורץ 10 פעמים; שני המדדים האחרים 3 פעמים כל אחד.",
+        "note": "גבוה יותר עדיף. xhigh וטבלת n-gram ב-BF16. ‏AIME25: עשר הרצות. GPQA ו-LiveCodeBench: שלוש הרצות. ‏Terminal-Bench 2.1 ו-DeepSWE: זרע יחיד. התרשימים אינם מבחני ראייה.",
         "max": 100,
         "metrics": [
           {
@@ -81,6 +88,26 @@
               68.95,
               71.24,
               72.19
+            ]
+          },
+          {
+            "name": "Terminal-Bench 2.1",
+            "scores": [
+              61.8,
+              57.3,
+              55.1,
+              62.9,
+              59.6
+            ]
+          },
+          {
+            "name": "DeepSWE",
+            "scores": [
+              62.8,
+              57.5,
+              60.2,
+              63.7,
+              61.1
             ]
           }
         ],
@@ -831,6 +858,25 @@
 <script id="news-data" type="application/json">
 <!-- NEWS:START -->
 [
+  {
+    "id": "uk-reynolds-ai-legislation-2026-12-06",
+    "date": "2026-12-06T10:28:41Z",
+    "category": "policy",
+    "status": "ראיון והצהרת עמדה, לא שינוי בחוק",
+    "title": "שר העסקים הבריטי מתנגד לחוק AI חד-צדדי",
+    "summary": "בראיון ל-BBC, ג׳ונתן ריינולדס אמר שחוק בריטי חד-צדדי עלול לפגוע בגישה של בריטניה למודלים מתקדמים שמפותחים בחו״ל. הוא אמר שפיקוח אנושי עדיין חלק מהגישה של הממשלה.",
+    "impact": "הראיון מחדד את המתח בין גישה למודלים מתקדמים לבין פיקוח מקומי. לא הוכרז שינוי בחוק או תחולה של חובה חדשה.",
+    "links": [
+      {
+        "label": "סיקור הראיון ב-BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o"
+      },
+      {
+        "label": "דיווח הגרדיאן",
+        "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+      }
+    ]
+  },
   {
     "id": "etsy-seller-ai-terms-reaction-2026-12-06",
     "date": "2026-12-06T08:00:50Z",
