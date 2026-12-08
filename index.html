@@ -4,6 +4,121 @@
 <!-- MODELS:START -->
 [
   {
+    "id": "alibaba-happywan",
+    "company": "Alibaba",
+    "name": "HappyWan / HappyWan Prime",
+    "releasedAt": "2026-12-07",
+    "description": "משפחת מודלי וידאו של Alibaba, שמפיקה עד 45 שניות עם אודיו ביצירה אחת. Prime היא הגרסה המהירה.",
+    "highlights": [
+      "תומך ביצירה מטקסט, מתמונות או מחומרי ייחוס, ובהארכת סרטון קיים.",
+      "רזולוציות 480p, 720p ו-1080p. לפי fal אפשר להזין עד 70 חומרי ייחוס מסוגי תמונה, וידאו ואודיו."
+    ],
+    "performance": [
+      "Alibaba מתארת את Prime כמהירה יותר מהגרסה הרגילה, אך לא אומת מבחן השוואתי מבוקר בין השתיים. לא נמצא דירוג מאומת ל-HappyWan ב-Artificial Analysis בבדיקה זו."
+    ],
+    "availability": [
+      "הגרסאות מופיעות ב-Alibaba Cloud Model Studio לפי אזור; שירות fal הודיע על זמינות HappyWan ב-7 בדצמבר.",
+      "לא אומתו משקולות פומביות, GGUF או תמיכה ב-llama.cpp, LM Studio ו-Ollama."
+    ],
+    "tags": [
+      "vision"
+    ],
+    "links": [
+      {
+        "label": "יומן גרסאות Alibaba Cloud",
+        "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+      },
+      {
+        "label": "התנסות ו-API ב-fal",
+        "url": "https://fal.ai/models/alibaba/happy-wan/text-to-video"
+      },
+      {
+        "label": "הודעת ההשקה של fal",
+        "url": "https://www.prnewswire.com/news-releases/fal-launches-alibabas-happywan-ai-video-model-302959545.html"
+      }
+    ]
+  },
+  {
+    "id": "cohere-transcribe-2",
+    "company": "Cohere",
+    "name": "Transcribe 2 / Transcribe 2 Nano",
+    "releasedAt": "2026-12-07",
+    "description": "שני מודלי תמלול עם משקולות פתוחות: 2B ו-450M. Cohere הכריזה על זמינות ב-API ב-7 בדצמבר; היסטוריית המשקולות מתחילה ב-4 בדצמבר.",
+    "highlights": [
+      "תמלול ב-14 שפות, כולל ערבית אך לא עברית, עם זיהוי שפה אוטומטי וחותמות זמן ברמת מילה.",
+      "בחירה בין תמלול מילה במילה לבין תמלול נקי שמסיר מילות מילוי וחזרות."
+    ],
+    "performance": [
+      "במדידות Cohere על שבעה מערכי אנגלית של Open ASR, שיעור שגיאות המילים היה 4.39% ב-Transcribe 2 ו-5.22% ב-Nano, מול 6.26% בדגם מרץ 2026. נמוך יותר עדיף.",
+      "לא נמצא ציון ב-Artificial Analysis לגרסאות 2 ו-2 Nano בבדיקה זו; הציון של דגם מרץ אינו ציון שלהן."
+    ],
+    "availability": [
+      "Apache 2.0, משקולות להורדה ו-Cohere Audio Transcriptions API. הרצה עצמית מתועדת ב-Transformers וב-vLLM; אין דרישת חומרה אחידה לכל שיטות ההרצה.",
+      "לא אומתו GGUF או תמיכה ב-llama.cpp, LM Studio ו-Ollama."
+    ],
+    "tags": [
+      "open",
+      "local"
+    ],
+    "links": [
+      {
+        "label": "הכרזה רשמית",
+        "url": "https://cohere.com/blog/transcribe-2"
+      },
+      {
+        "label": "Transcribe 2",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+      },
+      {
+        "label": "Transcribe 2 Nano",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+      },
+      {
+        "label": "מפרט ותוצאות",
+        "url": "https://docs.cohere.com/docs/transcribe"
+      }
+    ],
+    "benchmarks": [
+      {
+        "sourceLabel": "Cohere | מדידות יצרן",
+        "sourceUrl": "https://docs.cohere.com/docs/transcribe",
+        "note": "WER (%), נמוך יותר עדיף. נתוני Cohere נכון ל-1 בדצמבר 2026. Open ASR: שבעה מערכי אנגלית; FLEURS: ממוצע 14 שפות; הקלטות ארוכות: שישה מערכי אנגלית. לא תוצאות Artificial Analysis.",
+        "max": 20,
+        "variants": [
+          "Transcribe 2",
+          "Transcribe 2 Nano",
+          "Transcribe (03-2026)"
+        ],
+        "metrics": [
+          {
+            "name": "Open ASR | אנגלית",
+            "scores": [
+              4.39,
+              5.22,
+              6.26
+            ]
+          },
+          {
+            "name": "FLEURS | 14 שפות",
+            "scores": [
+              2.99,
+              4.51,
+              5.31
+            ]
+          },
+          {
+            "name": "הקלטות ארוכות | אנגלית",
+            "scores": [
+              7.77,
+              8.2,
+              15.32
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "ista-daslab-qwen4-35b-a3b-gsq-rco-gguf",
     "company": "ISTA DASLab",
     "name": "Qwen4-35B-A3B GSQ-RCO GGUF",
@@ -858,6 +973,59 @@
 <script id="news-data" type="application/json">
 <!-- NEWS:START -->
 [
+  {
+    "id": "interoperable-context-2026-12-07",
+    "date": "2026-12-07",
+    "category": "agents",
+    "status": "מכתב כוונות וקבוצת עבודה",
+    "title": "ארבע חברות רוצות להקל על מעבר בין סוכני AI",
+    "summary": "OpenAI, Notion, Microsoft ו-NVIDIA פרסמו מכתב משותף להרחבת תקנים שמאפשרים להשתמש בהוראות, במסמכים ובבסיסי ידע ביותר מסוכן אחד.",
+    "impact": "היעד הוא להחליף סוכן בלי להקים מחדש את סביבת העבודה. זו התחייבות לפיתוח תקנים, לא יכולת שכבר הושקה. המכתב מבהיר שהיסטוריית שיחות וזיכרונות יכולים להישאר פרטיים.",
+    "links": [
+      {
+        "label": "המכתב הרשמי",
+        "url": "https://interoperable-context.org/letter"
+      },
+      {
+        "label": "Reuters",
+        "url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/"
+      }
+    ]
+  },
+  {
+    "id": "meta-muse-eu-2026-12-07",
+    "date": "2026-12-07",
+    "category": "products",
+    "status": "הרחבת זמינות",
+    "title": "Meta השיקה את Muse לבני 18 ומעלה באיחוד האירופי",
+    "summary": "Meta פתחה את סוכן Muse למשתמשים בגירים באיחוד האירופי ב-iOS, באנדרואיד ובאתר Muse. מדובר בהרחבה גאוגרפית של מוצר קיים, לא במודל חדש.",
+    "impact": "הסוכן יכול לתכנן ולבצע משימות בשירותים מחוברים. הזמינות במשקפי Meta הוכרזה להמשך, ולא כחלק מההשקה הזו.",
+    "links": [
+      {
+        "label": "הודעת Meta",
+        "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+      }
+    ]
+  },
+  {
+    "id": "datology-series-b-2026-12-07",
+    "date": "2026-12-07",
+    "category": "industry",
+    "status": "סבב גיוס",
+    "title": "DatologyAI גייסה 100 מיליון דולר לסינון נתוני אימון",
+    "summary": "DatologyAI גייסה 100 מיליון דולר בסבב B לפי שווי של מיליארד דולר, לפי דיווח Reuters על הודעת החברה. NEA אישרה שהובילה את הסבב במשותף עם Bain Capital Ventures.",
+    "impact": "החברה מוכרת כלים לבחירת נתונים לאימון מודלים בתוך סביבת הענן של הלקוח. הגיוס אינו מדד לשיפור ביצועי המודלים.",
+    "links": [
+      {
+        "label": "NEA, ממובילות הסבב",
+        "url": "https://www.nea.com/blog/the-lost-art-of-data-why-nea-is-investing-in-datologyai"
+      },
+      {
+        "label": "דיווח Reuters",
+        "url": "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305"
+      }
+    ]
+  },
   {
     "id": "uk-reynolds-ai-legislation-2026-12-06",
     "date": "2026-12-06T10:28:41Z",
