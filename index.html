@@ -4,6 +4,261 @@
 <!-- MODELS:START -->
 [
   {
+    "id": "google-nano-banana-3",
+    "company": "Google DeepMind",
+    "name": "Nano Banana 3",
+    "releasedAt": "2026-12-08T17:00:00Z",
+    "description": "מודל יצירה ועריכת תמונות שמבודד אובייקטים, מפרק תמונה לשכבות ומאפשר לשנות חלקים בלי לייצר מחדש את כל התמונה.",
+    "highlights": [
+      "עריכה ממוקדת של אובייקט, שכבות נפרדות לרקע, פריטים וטקסט, שקיפות וייצוא SVG עם טקסט ניתן לעריכה בממשקים תומכים.",
+      "יצירה טבעית ב-1K ו-2K והגדלה עד 8K; זה אינו פלט 8K טבעי."
+    ],
+    "performance": [
+      "בדיקה עצמאית של Artificial Analysis, נכון ל-9 בדצמבר: בעריכה AA-Image-Editing v2.1 קיבל 1,189±14 Elo מול 1,151±12 ל-Nano Banana 2.1; ביצירה מטקסט AA-Image-T2I v2.1 קיבל 1,215±14 מול 1,170±11.",
+      "אלה הצבעות העדפה עיוורות, לא בדיקת איכות 8K, שקיפות או נכונות שכבות."
+    ],
+    "availability": [
+      "הפריסה החלה ב-Gemini, בחיפוש Google, ב-Flow ובכלים של שותפים, כולל Figma Weave. ב-Gemini API בתשלום וב-AI Studio לפי הזכאות; היכולות משתנות בין מוצרים.",
+      "מודל סגור בענן. אין משקולות פומביות או תמיכה מאומתת ב-GGUF, llama.cpp, LM Studio או Ollama."
+    ],
+    "tags": [
+      "vision"
+    ],
+    "links": [
+      {
+        "label": "הכרזה רשמית",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      },
+      {
+        "label": "כרטיס המודל",
+        "url": "https://deepmind.google/models/model-cards/nano-banana-3/"
+      },
+      {
+        "label": "Artificial Analysis: עריכה",
+        "url": "https://artificialanalysis.ai/image/leaderboard/editing"
+      },
+      {
+        "label": "Artificial Analysis: יצירה מטקסט",
+        "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+      }
+    ],
+    "benchmarks": [
+      {
+        "sourceLabel": "Artificial Analysis | הערכה עצמאית",
+        "sourceUrl": "https://artificialanalysis.ai/image/leaderboard/editing",
+        "reference": {
+          "label": "טבלת יצירה מטקסט",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        "note": "שני מבחני העדפה עיוורת מוצגים בנפרד, גרסת v2.1, קטגוריית Overall. נכון ל-9 בדצמבר 2026. בעריכה 4,955 ו-8,253 השוואות; ביצירה מטקסט 4,965 ו-7,319 בהתאמה. 1,300 הוא קצה הציר, לא ציון מרבי.",
+        "max": 1300,
+        "unit": "Elo",
+        "variants": [
+          "Nano Banana 3",
+          "Nano Banana 2.1"
+        ],
+        "metrics": [
+          {
+            "name": "AA-Image-Editing v2.1",
+            "scores": [
+              1189,
+              1151
+            ]
+          },
+          {
+            "name": "AA-Image-T2I v2.1",
+            "scores": [
+              1215,
+              1170
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "google-magenta-realtime-3",
+    "company": "Google DeepMind",
+    "name": "Magenta RealTime 3",
+    "releasedAt": "2026-12-08",
+    "description": "מודל מוזיקה מקומי של 2.3B פרמטרים שמאזין לנגינה חיה ויוצר ליווי בזמן אמת, תוך התאמה לקצב ולהרמוניה.",
+    "highlights": [
+      "קולט סטרים חי מכלי נגינה, מיקרופון או תחנת אודיו, ומאפשר לכוון את סגנון הליווי והתפקיד המוזיקלי בזמן הנגינה."
+    ],
+    "performance": [
+      "גוגל מדווחת על קצב עיבוד של פריים בכל 40 אלפיות שנייה ב-Apple Silicon; זה אינו זמן ההשהיה הכולל של המערכת. המודל מנבא 320 אלפיות שנייה מראש כדי לפצות על עיכובים.",
+      "בבדיקת 9 בדצמבר לא נמצא ציון Artificial Analysis לגרסה הזו."
+    ],
+    "availability": [
+      "משקולות CC BY 4.0 וקוד Apache 2.0. האפליקציה ונתיב ההרצה בזמן אמת מתועדים ל-macOS על Apple Silicon.",
+      "לא נמצאו GGUF או תמיכה מאומתת ב-llama.cpp, LM Studio או Ollama."
+    ],
+    "tags": [
+      "open",
+      "local"
+    ],
+    "links": [
+      {
+        "label": "הכרזה והדגמות",
+        "url": "https://magenta.withgoogle.com/magenta-realtime-3"
+      },
+      {
+        "label": "משקולות וכרטיס מודל",
+        "url": "https://huggingface.co/google/magenta-realtime-3"
+      }
+    ]
+  },
+  {
+    "id": "command-code-crux-alpha",
+    "company": "Command Code (ספקית הגישה)",
+    "name": "Crux Alpha",
+    "releasedAt": "2026-12-08",
+    "description": "תצוגה מקדימה של מודל הסקה דרך Command Code. זהות המפתחת לא פורסמה, ואין אישור שמדובר במודל בסיס חדש.",
+    "highlights": [
+      "חלון הקשר של מיליון טוקנים לפי הספקית."
+    ],
+    "performance": [
+      "בבדיקת 9 בדצמבר לא נמצא ציון Artificial Analysis לגרסה הזו.",
+      "לא נמצאה השוואה מבוקרת שמאפשרת להסיק על הביצועים מול מודלים אחרים."
+    ],
+    "availability": [
+      "גישה זמנית ללקוחות Command Code, עד 400 בקשות ביום ללא חיוב על הבקשות במסגרת התצוגה. לפי הספקית, היא אינה מתאימה לעבודה רגישה: ספק המודל עשוי לשמור קלטים ותוצרים.",
+      "לא אומתו משקולות פומביות, GGUF, הרצה מקומית או תמיכה ב-llama.cpp, LM Studio ו-Ollama."
+    ],
+    "tags": [],
+    "links": [
+      {
+        "label": "תיעוד התצוגה המקדימה",
+        "url": "https://commandcode.ai/docs/resources/pricing-limits"
+      }
+    ]
+  },
+  {
+    "id": "meta-muse-ember-1-1",
+    "company": "Meta",
+    "name": "Muse Ember 1.1",
+    "releasedAt": "2026-12-08",
+    "description": "עדכון למודל ההסקה החסכוני של Meta, המיועד למשימות קוד ועבודה תכופה של סוכנים.",
+    "highlights": [
+      "חלון הקשר של מיליון טוקנים; מזהה API חדש, muse-ember-1.1.",
+      "לפי Meta, מחירי טוקני הקלט והפלט נמוכים ב-30% מהגרסה הקודמת בתעריף הרגיל."
+    ],
+    "performance": [
+      "בדיקה עצמאית של Artificial Analysis: ב-Intelligence Index v5.0.2 במאמץ Max, הדגם קיבל 41 נקודות מול 36 ל-Ember הקודם. עלות למשימת מבחן: כ-0.08 דולר, כ-43% פחות לפי ההשוואה המדווחת.",
+      "ב-AA-Omniscience שיעור ההזיות עלה מ-17.4% ל-24.2%, לצד יותר ניסיונות לענות. אין להסיק שיפור אחיד באמינות."
+    ],
+    "availability": [
+      "Meta Model API ו-Muse Code, וכן שותפים ובהם Google Cloud ו-OpenRouter. Meta פרסמה תעריף מבוא חינמי עד 15 בדצמבר.",
+      "מודל סגור בענן. אין משקולות פומביות או תמיכה מאומתת ב-GGUF, llama.cpp, LM Studio או Ollama."
+    ],
+    "tags": [
+      "vision",
+      "agents"
+    ],
+    "links": [
+      {
+        "label": "הכרזת Meta",
+        "url": "https://research.meta.ai/blog/muse-ember-1-1"
+      },
+      {
+        "label": "Artificial Analysis",
+        "url": "https://artificialanalysis.ai/articles/muse-ember-1-1"
+      },
+      {
+        "label": "תיעוד Google Cloud",
+        "url": "https://docs.cloud.google.com/gemini/platform/models/partner-models/meta/muse-ember-1-1"
+      }
+    ],
+    "benchmarks": [
+      {
+        "sourceLabel": "Artificial Analysis | הערכה עצמאית",
+        "sourceUrl": "https://artificialanalysis.ai/articles/muse-ember-1-1",
+        "note": "מדד Intelligence Index v5.0.2, במאמץ Max בשתי הגרסאות, פרסום 8 בדצמבר 2026. 50 הוא קצה הציר, לא ציון מרבי.",
+        "max": 50,
+        "unit": "נקודות מדד",
+        "variants": [
+          "Muse Ember 1.1",
+          "Muse Ember"
+        ],
+        "metrics": [
+          {
+            "name": "Intelligence Index v5.0.2",
+            "scores": [
+              41,
+              36
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shanghai-ai-lab-sage-evolve-35b",
+    "company": "Shanghai AI Laboratory",
+    "name": "Sage-Evolve-35B",
+    "releasedAt": "2026-12-08",
+    "description": "מודל MoE של כ-35B פרמטרים בסך הכול וכ-3B פעילים לטוקן לפי תצורת Qwen3.5-A3B, עם דגש על הקשר ארוך ומילוי הוראות.",
+    "highlights": [
+      "משקולות חדשות מתהליך אימון המשך שמאתר פערי יכולת ובודק אם השינויים שיפרו אותם; הושלם פרסום 22 חלקי המשקולות ב-8 בדצמבר."
+    ],
+    "performance": [
+      "נתוני המעבדה: 66.00 ב-LongBench v2 מול 58.05 ל-Qwen3.5-35B-A3B; ב-RULER ‏128K השיפור קטן יותר, 97.78 מול 97.50.",
+      "בבדיקת 9 בדצמבר לא נמצא ציון Artificial Analysis לגרסה הזו."
+    ],
+    "availability": [
+      "משקולות MIT ב-Hugging Face והרצה עצמית מתועדת ב-Transformers, vLLM ו-SGLang. דרישות הזיכרון משתנות עם הכימות ואורך ההקשר.",
+      "פורסם GGUF קהילתי של Bartowski, כולל מקרן תמונה נפרד. לא אומתה הרצה של הקובץ המדויק ב-llama.cpp, LM Studio או Ollama בבדיקה זו."
+    ],
+    "tags": [
+      "open",
+      "local",
+      "gguf",
+      "vision"
+    ],
+    "links": [
+      {
+        "label": "המשקולות והמדדים",
+        "url": "https://huggingface.co/internlm/Sage-Evolve-35B"
+      },
+      {
+        "label": "קוד ומסמכים",
+        "url": "https://github.com/InternLM/Sage-Evolve"
+      },
+      {
+        "label": "GGUF קהילתי",
+        "url": "https://huggingface.co/bartowski/Sage-Evolve-35B-GGUF"
+      }
+    ],
+    "benchmarks": [
+      {
+        "sourceLabel": "Shanghai AI Laboratory | מדידות המפתחת",
+        "sourceUrl": "https://huggingface.co/internlm/Sage-Evolve-35B#evaluation-results",
+        "note": "השוואת המפתחת בטבלת כרטיס המודל, בדיקה ב-9 בדצמבר 2026. ציון מ-0 עד 100 לכל מבחן; גבוה יותר עדיף.",
+        "max": 100,
+        "variants": [
+          "Sage-Evolve-35B",
+          "Qwen3.5-35B-A3B"
+        ],
+        "metrics": [
+          {
+            "name": "LongBench v2",
+            "scores": [
+              66,
+              58.05
+            ]
+          },
+          {
+            "name": "RULER 128K",
+            "scores": [
+              97.78,
+              97.5
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "alibaba-happywan",
     "company": "Alibaba",
     "name": "HappyWan / HappyWan Prime",
@@ -973,6 +1228,90 @@
 <script id="news-data" type="application/json">
 <!-- NEWS:START -->
 [
+  {
+    "id": "anthropic-cryptanalysis-usage-2026-12-08",
+    "date": "2026-12-08",
+    "category": "safety",
+    "status": "עדכון מדיניות שירות",
+    "title": "Anthropic עדכנה את כללי השימוש ב-Claude למחקר הצפנה",
+    "summary": "Anthropic אסרה שימוש ב-Claude לפיתוח שיטות חדשות או משופרות לשבירת הצפנה נפוצה והרחיבה את מנגנוני האכיפה.",
+    "impact": "זו מדיניות חברה, לא חוק חדש. Anthropic מזהירה שחלק מהמחקר הלגיטימי הסמוך לתחום עלול להיחסם בטעות.",
+    "links": [
+      {
+        "label": "הודעת Anthropic",
+        "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+      },
+      {
+        "label": "Reuters",
+        "url": "https://www.reuters.com/legal/litigation/anthropic-bars-claude-use-new-methods-break-encryption-2026-12-08/"
+      }
+    ]
+  },
+  {
+    "id": "huggingface-ssh-pqc-2026-12-08",
+    "date": "2026-12-08",
+    "category": "safety",
+    "status": "שינוי מתוכנן",
+    "title": "Hugging Face הודיעה על החלפת מפתחות שרת ב-SSH",
+    "summary": "Hugging Face הודיעה שב-9 בדצמבר בשעה 11:00 שעון ישראל תחליף את מפתחות השרת של ה-Hub, Spaces ו-Jobs ב-SSH, ותוסיף מפתחות פוסט-קוונטיים.",
+    "impact": "משתמשי Git דרך SSH ותהליכי CI שמקבעים מפתחות צריכים להשוות מול המפתחות הרשמיים לפני אישור החיבור. HTTPS וטוקני גישה לא מושפעים.",
+    "links": [
+      {
+        "label": "הודעה והנחיות רשמיות",
+        "url": "https://huggingface.co/blog/ssh-post-quantum"
+      }
+    ]
+  },
+  {
+    "id": "aa-browser-office-eval-2026-12-08",
+    "date": "2026-12-08",
+    "category": "research",
+    "status": "בדיקה עצמאית",
+    "title": "שלושה מודלים קיבלו 98% במבחן Office בדפדפן",
+    "summary": "Artificial Analysis בדקה 52 משימות ב-Excel, Word ו-PowerPoint בדפדפן, באמצעות צילומי מסך ופעולות ממשק בלבד. GPT-6 Astra, GPT-6.1 Terra ו-Claude Opus 5.5 קיבלו 98% במאמץ Max.",
+    "impact": "הציונים אינם הוכחה שעבודת משרד כללית נפתרה. ברבות מהריצות שאיבדו נקודות, הסוכן דיווח שסיים בלי לציין מגבלה.",
+    "links": [
+      {
+        "label": "המחקר והמתודולוגיה",
+        "url": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser"
+      }
+    ],
+    "benchmark": {
+      "metric": "ממוצע על 52 משימות Office בדפדפן",
+      "version": "Artificial Analysis | 8.12.2026",
+      "unit": "%",
+      "note": "מאמץ Max, צילומי מסך, הקלדה ולחיצות בלבד. ציונים מעוגלים לפי תקציר המבחן.",
+      "variants": [
+        "GPT-6 Astra",
+        "GPT-6.1 Terra",
+        "Claude Opus 5.5",
+        "GPT-6.1 Sol"
+      ],
+      "scores": [
+        98,
+        98,
+        98,
+        97
+      ],
+      "max": 100,
+      "sourceUrl": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser"
+    }
+  },
+  {
+    "id": "microsoft-ai-safety-call-2026-12-08",
+    "date": "2026-12-08",
+    "category": "policy",
+    "status": "עמדת חברה",
+    "title": "Microsoft קראה לקונגרס לחייב הערכות בטיחות לפני השקת מודלים מתקדמים",
+    "summary": "נשיא Microsoft בראד סמית ביקש מהקונגרס לקדם חקיקת בטיחות AI בחצי הראשון של 2027, כולל הערכות ממשלתיות מחייבות למודלי חזית.",
+    "impact": "זו קריאה של Microsoft, לא חקיקה שהוגשה או נכנסה לתוקף בעקבות ההודעה.",
+    "links": [
+      {
+        "label": "העמדה הרשמית",
+        "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+      }
+    ]
+  },
   {
     "id": "interoperable-context-2026-12-07",
     "date": "2026-12-07",
