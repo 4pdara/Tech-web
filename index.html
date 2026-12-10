@@ -4,6 +4,203 @@
 <!-- MODELS:START -->
 [
   {
+    "id": "bfl-flux-3-1-video",
+    "company": "Black Forest Labs",
+    "name": "FLUX 3.1 Video (Fast / Quality)",
+    "releasedAt": "2026-12-09",
+    "description": "מודל וידאו ליצירה ולעריכה מרפרנסים. אפשר לשלב תמונות, קטעי וידאו ואודיו באותה בקשה כדי להכתיב מראה, תנועה וקול.",
+    "highlights": [
+      "תומך ביצירה מטקסט או מתמונה, בעריכת וידאו וביצירה מכמה רפרנסים. התיעוד מציין 5-20 שניות בבחירת משך ידנית."
+    ],
+    "performance": [
+      "בדיקה של Design Arena, כפי שפורסמה בידי BFL ב-9 בדצמבר: מצב Quality דורג ראשון בשתי משימות יצירה מרפרנסים. בסרטון 720p של 5 שניות משתי תמונות נמדדו 28.1 שניות. זה אינו זמן מובטח לכל רזולוציה או משימה.",
+      "לא נמצא דירוג Artificial Analysis לגרסה המדויקת."
+    ],
+    "availability": [
+      "Fast ו-Quality זמינים ב-BFL API. לא אומתו משקולות להורדה ציבורית או הרצה מקומית.",
+      "לא נמצאו GGUF מאומת או תמיכה מאומתת ב-llama.cpp, ב-LM Studio וב-Ollama לגרסה זו."
+    ],
+    "tags": [
+      "vision"
+    ],
+    "links": [
+      {
+        "label": "הכרזה ותוצאות Design Arena",
+        "url": "https://bfl.ai/blog/flux-3-1-video"
+      },
+      {
+        "label": "תיעוד API",
+        "url": "https://docs.bfl.ai/flux_3_1/flux31_video_overview"
+      }
+    ]
+  },
+  {
+    "id": "ideogram-4-6-dev",
+    "company": "Ideogram",
+    "name": "Ideogram 4.6 Dev",
+    "releasedAt": "2026-12-09",
+    "description": "שחרור משקולות לגרסת Dev של Ideogram 4.6 הקיים: מודל 9.3B ליצירה ולעריכת תמונות, עד 4096×4096.",
+    "highlights": [
+      "אותו checkpoint יוצר תמונות מטקסט ועורך תמונה בהוראה כתובה. קוד הרצה ואימון LoRA פורסם."
+    ],
+    "performance": [
+      "לא נמצא מבחן עצמאי לגרסת Dev המדויקת. ב-Rapidata Multi-Step Image Edit, הגרסה המתארחת Ideogram 4.6 Precise Edit High Quality קיבלה 1,818±27 Elo מול 1,799±25 ל-4.5; רווחי הסמך חופפים, והתוצאה אינה של Dev."
+    ],
+    "availability": [
+      "משקולות לאחר קבלת תנאים: BF16 ‏38GB, FP8 ‏21GB, NF4 ‏14GB להורדה. לפי Ideogram, FP8 ו-NF4 נכנסות בכרטיס 24GB; Diffusers נתמך ב-BF16.",
+      "הקוד Apache-2.0; תנאי המשקולות מתירים שימוש מסחרי בכפוף לסף הכנסות שנתי של פחות ממיליון דולר וליתר התנאים. שירות מתארח דורש הסכם נפרד.",
+      "GGUF קהילתי של leejet ב-Q4_K_M וב-Q8_0 להרצה עם stable-diffusion.cpp; לא אומתה תמיכה ב-llama.cpp, ב-LM Studio או ב-Ollama."
+    ],
+    "tags": [
+      "local",
+      "gguf",
+      "vision"
+    ],
+    "links": [
+      {
+        "label": "הכרזה ותנאים",
+        "url": "https://ideogram.ai/models/4.6-dev/"
+      },
+      {
+        "label": "BF16",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+      },
+      {
+        "label": "FP8",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-fp8"
+      },
+      {
+        "label": "NF4",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-nf4"
+      },
+      {
+        "label": "GGUF",
+        "url": "https://huggingface.co/leejet/Ideogram-4.6-dev-GGUF"
+      },
+      {
+        "label": "מדד Rapidata לגרסת הענן",
+        "url": "https://www.benchmark.ai/multi-step-image-edit"
+      }
+    ]
+  },
+  {
+    "id": "ai2-litagent-single-sft-9b-dec-2026",
+    "company": "Ai2",
+    "name": "LitAgent Single SFT 9B",
+    "releasedAt": "2026-12-09T18:03:45Z",
+    "description": "Ai2 העלתה משקולות ל-checkpoint מחקרי חדש בקטלוג שלה. זה אינו שחרור של מודל בסיס חדש.",
+    "highlights": [
+      "שם ה-checkpoint כולל 9B; Hugging Face מציג כ-10B פרמטרים ומזהה תצורת Qwen3.5. אין כרטיס מודל מפורט שמסביר את ההבדל."
+    ],
+    "performance": [
+      "לא פורסמו תוצאות בכרטיס המודל ולא נמצאה מדידה עצמאית לגרסה המדויקת."
+    ],
+    "availability": [
+      "משקולות BF16 בפורמט Safetensors נגישות. לא אומתו רישיון מפורש, API מתארח או דרישת חומרה.",
+      "לא נמצאו GGUF מאומת או תמיכה מאומתת ב-llama.cpp, ב-LM Studio וב-Ollama לגרסה זו."
+    ],
+    "tags": [],
+    "links": [
+      {
+        "label": "משקולות וקובצי המודל",
+        "url": "https://huggingface.co/allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026"
+      }
+    ]
+  },
+  {
+    "id": "ai2-specter3",
+    "company": "Ai2",
+    "name": "SPECTER3 (Small / Base / Large / Late)",
+    "releasedAt": "2026-12-08",
+    "description": "ארבעה מודלי Embedding באנגלית לאיתור מאמרים, פטנטים ומקורות רלוונטיים. לא מודלי צ׳אט.",
+    "highlights": [
+      "Small ‏270M, Base ‏0.6B ו-Large ‏4B מייצגים כל מסמך בווקטור אחד. Late ‏0.6B שומר וקטור לכל טוקן, במחיר של אינדקס גדול יותר.",
+      "עם המודלים שוחררו קוד, נתונים ומבחן SPECTER-Bench."
+    ],
+    "performance": [
+      "ב-SPECTER-Bench של Ai2, ‏Base קיבל 0.828 nDCG@10 על פני 54 מערכי דירוג לעומת 0.721 ל-SPECTER2. בחיפוש על 48 מערכים, Base הגיע ל-82.4% Recall@100, Large ל-83.8% ו-SPECTER2 ל-67.1%. לא נמצאה תוצאה מקבילה ב-Artificial Analysis."
+    ],
+    "availability": [
+      "משקולות Apache-2.0 להורדה והרצה מקומית. הדרישות משתנות לפי גודל המודל והאינדקס; לא פורסם מינימום אחיד.",
+      "לא נמצאו GGUF מאומת או תמיכה מאומתת ב-llama.cpp, ב-LM Studio וב-Ollama לגרסה זו."
+    ],
+    "tags": [
+      "open",
+      "local"
+    ],
+    "links": [
+      {
+        "label": "הכרזה ותוצאות",
+        "url": "https://allenai.org/blog/specter3"
+      },
+      {
+        "label": "Small",
+        "url": "https://huggingface.co/allenai/specter3-small"
+      },
+      {
+        "label": "Base",
+        "url": "https://huggingface.co/allenai/specter3-base"
+      },
+      {
+        "label": "Large",
+        "url": "https://huggingface.co/allenai/specter3-large"
+      },
+      {
+        "label": "Late",
+        "url": "https://huggingface.co/allenai/specter3-late"
+      }
+    ],
+    "benchmarks": [
+      {
+        "title": "דירוג תוצאות חיפוש",
+        "sourceLabel": "Ai2 - בדיקת המפתחת",
+        "sourceUrl": "https://allenai.org/blog/specter3",
+        "note": "SPECTER-Bench, ממוצע על 54 מערכי דירוג. ערך גבוה יותר עדיף.",
+        "max": 1,
+        "unit": "nDCG@10",
+        "variants": [
+          "SPECTER3-base",
+          "Harrier-0.6B",
+          "SPECTER2"
+        ],
+        "metrics": [
+          {
+            "name": "nDCG@10",
+            "scores": [
+              0.828,
+              0.792,
+              0.721
+            ]
+          }
+        ]
+      },
+      {
+        "title": "איתור מסמכים רלוונטיים",
+        "sourceLabel": "Ai2 - בדיקת המפתחת",
+        "sourceUrl": "https://allenai.org/blog/specter3",
+        "note": "SPECTER-Bench, ממוצע Recall@100 בחיפוש על 48 מערכים עם מאגר מועמדים מלא.",
+        "max": 100,
+        "variants": [
+          "SPECTER3-large",
+          "SPECTER3-base",
+          "Harrier-0.6B",
+          "SPECTER2"
+        ],
+        "metrics": [
+          {
+            "name": "Recall@100",
+            "scores": [
+              83.8,
+              82.4,
+              79.6,
+              67.1
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "google-nano-banana-3",
     "company": "Google DeepMind",
     "name": "Nano Banana 3",
@@ -1228,6 +1425,126 @@
 <script id="news-data" type="application/json">
 <!-- NEWS:START -->
 [
+  {
+    "id": "nvidia-delayed-10q-2026-12-09",
+    "date": "2026-12-09",
+    "category": "industry",
+    "status": "דוח רשמי",
+    "title": "NVIDIA הגישה את הדוח הרבעוני שנדחה",
+    "summary": "בדוח ל-SEC החברה דיווחה על ליקויים מהותיים בבקרות הדיווח. בין היתר, היא מעדכנת על הסכם הרכישה של Hugging Face שנחתם בספטמבר.",
+    "impact": "זו אינה הכרזה על רכישה חדשה או אישור שהעסקה נסגרה. הדוח נותן תמונת מצב רשמית על החברה שמספקת חלק מרכזי מתשתיות ה-AI.",
+    "links": [
+      {
+        "label": "דוח NVIDIA ל-SEC",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
+      }
+    ]
+  },
+  {
+    "id": "google-gemini-agent-rollout-2026-12-09",
+    "date": "2026-12-09",
+    "category": "agents",
+    "status": "פריסה מדורגת",
+    "title": "Google מתחילה לפרוס את Gemini agent לארגונים",
+    "summary": "הסוכן מתחיל להיפתח בהדרגה ברשת ובנייד, עם סוכנים ייעודיים קטנים בשם minis. מנהלי מערכת יכולים לאפשר מודלי Claude מסוימים.",
+    "impact": "מודלי OpenAI צפויים רק בתצוגה מקדימה בשבוע הבא לפי Google. לא כל הלקוחות יקבלו את אותן יכולות מיד.",
+    "links": [
+      {
+        "label": "הודעת Google Cloud",
+        "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+      }
+    ]
+  },
+  {
+    "id": "us-claim-act-2026-12-09",
+    "date": "2026-12-09",
+    "category": "policy",
+    "status": "הצעת חוק",
+    "title": "בקונגרס הוצעה מסגרת אחריות לנזק ממערכות AI",
+    "summary": "הצעת CLAIM Act מבקשת להגדיר מתי אפשר להטיל אחריות על מפתחי מערכת AI בגין נזק לצד שלישי, בכפוף לחריגים.",
+    "impact": "זו הצעת חוק, לא שינוי בדין. המציעים מציינים שההצעה אינה מבטלת את חוקי המדינות.",
+    "links": [
+      {
+        "label": "הודעת מגישי ההצעה",
+        "url": "https://balint.house.gov/news/documentsingle.aspx?DocumentID=875"
+      }
+    ]
+  },
+  {
+    "id": "ngrid-hatzerim-storage-2026-12-09",
+    "date": "2026-12-09",
+    "category": "industry",
+    "status": "הסכם נחתם",
+    "title": "בישראל: nGrid תנהל אגירת חשמל בפרויקט חצרים",
+    "summary": "nGrid, ערבה פאוור וקיבוץ חצרים חתמו על הסכמים לאספקה ולאגירה ל-20 שנה. לפי גלובס, החברה תשתמש ב-AI כדי להחליט מתי משתלם לטעון ולפרוק את הסוללות.",
+    "impact": "450 מיליון ש״ח הם הערכת שווי החשמל שיסופק לאורך התקופה, לא עלות הקמה או תוצאה שכבר הושגה.",
+    "links": [
+      {
+        "label": "גלובס: פרטי ההסכם",
+        "url": "https://en.globes.co.il/en/article-ngrid-signs-nis-450m-energy-storage-deal-1001566876"
+      },
+      {
+        "label": "פרטי ההכרזה בעברית",
+        "url": "https://funder.co.il/article/217402"
+      }
+    ],
+    "tags": [
+      "israel-hebrew"
+    ]
+  },
+  {
+    "id": "reflection-robotics-rm1-2026-12-09",
+    "date": "2026-12-09",
+    "category": "robotics",
+    "status": "חשיפה וגיוס Seed",
+    "title": "Reflection Robotics חשפה את RM-1 לזרועות תעשייתיות",
+    "summary": "החברה הציגה מודל שמיועד ללמד זרועות קיימות משימות הרכבה מדויקות מתוך הדגמה, והודיעה על גיוס של 12 מיליון דולר.",
+    "impact": "זהו ניסיון לשדרג ציוד שכבר קיים במפעל. לא אומתו משקולות ציבוריות או תוצאות עצמאיות על קווי ייצור.",
+    "links": [
+      {
+        "label": "הודעת החברה",
+        "url": "https://www.webwire.com/ViewPressRel.asp?SESSIONID=&aId=365298"
+      },
+      {
+        "label": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+      }
+    ]
+  },
+  {
+    "id": "weride-genesis-2-2026-12-09",
+    "date": "2026-12-09",
+    "category": "robotics",
+    "status": "חשיפה של מערכת קניינית",
+    "title": "WeRide הציגה סימולציה לתרחישי נהיגה נדירים",
+    "summary": "GENESIS 2.0 יוצר כמה התפתחויות אפשריות מאותו מצב בכביש, כדי לבדוק החלטות של רכב אוטונומי גם בתרחישים נדירים.",
+    "impact": "WeRide מדווחת שהסתגלות לעיר חדשה עשויה לרדת מ-8-10 ל-3-4 חודשים. זו הערכת החברה, לא אימות חיצוני או השקה של שירות בעיר חדשה.",
+    "links": [
+      {
+        "label": "הודעת WeRide",
+        "url": "https://ir.weride.ai/news-releases/news-release-details/weride-unveils-genesis-20-advancing-world-models-reconstructing"
+      }
+    ]
+  },
+  {
+    "id": "amphionlive-duplex-paper-2026-12-09",
+    "date": "2026-12-09",
+    "category": "research",
+    "status": "דוח טכני ועדכון הדגמה",
+    "title": "AmphionLive פרסמה דוח על סוכן קולי שמקשיב בזמן דיבור",
+    "summary": "הדוח מתאר סוכן שמקבל הפרעות תוך כדי דיבור ומעביר משימות ארוכות לסוכן נוסף. הצוות גם עדכן את ההדגמה. חבילות המשקולות 0.6B, ‏1.7B, ‏4B ו-9B פורסמו קודם.",
+    "impact": "ב-Full-Duplex-Bench 1.0 מחברי המחקר מדווחים על שנייה בממוצע לתגובה ו-4.2% קטיעות מוקדמות ב-9B. זהו מבחן המחברים, לא מדידה של Artificial Analysis.",
+    "links": [
+      {
+        "label": "דוח המחקר",
+        "url": "https://arxiv.org/abs/2612.13684"
+      },
+      {
+        "label": "קוד, משקולות והדגמה",
+        "url": "https://github.com/AmphionTeam/AmphionLive"
+      }
+    ]
+  },
   {
     "id": "anthropic-cryptanalysis-usage-2026-12-08",
     "date": "2026-12-08",
