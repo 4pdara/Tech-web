@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T20:55:20+00:00",
+  "checkedAt": "2026-12-10T20:56:58+00:00",
   "available": [
     "consumer",
     "economy",
@@ -137,6 +137,15 @@
       "domain": "globes.co.il",
       "publishedAt": "2026-12-10T12:16:52+00:00",
       "category": "economy",
+      "route": "search"
+    },
+    {
+      "title": "מהפכת העמלות בביט: המדריך המלא להתייקרות שתיכנס לתוקף בינואר",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PWERwZFdIdV9IWHl5TGxSanFiYzRWUm04RmFMdUltTnNpMER1QjBkM1ZPelRpU3BHS1NRN3dHNUNJUS0xdVBmVjVvTEhIRU5DWTU4Tmg4QzVCZlRtMWRVVE1DX1lqWnZEVWlSQWpKRUNEcjdPRHd3bHpZTQ?oc=5",
+      "source": "mako",
+      "domain": "mako.co.il",
+      "publishedAt": "2026-12-10T12:13:00+00:00",
+      "category": "consumer",
       "route": "search"
     },
     {
