@@ -4,6 +4,11 @@ on:
     - cron: "10 8 * * *"
       timezone: Asia/Jerusalem
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/hebrew-headlines.yml'
+      - 'scripts/collect-hebrew-news.py'
 
 permissions:
   contents: write
