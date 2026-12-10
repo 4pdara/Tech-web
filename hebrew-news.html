@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="כותרות בעברית בכלכלה, מדע, טכנולוגיה וצרכנות, עם קישורים למקורות.">
+<link rel="canonical" href="https://4pdara.github.io/Tech-web/hebrew-news.html">
+<link rel="stylesheet" href="./magazine.css">
+<title>חדשות בעברית | Tech Web</title>
+<style>
+@media(max-width:700px){.mobile-dock .mobile-dock-inner{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.hebrew-main{max-width:900px}.hebrew-intro{border-block-end:1px solid var(--rule);padding-block-end:22px}.hebrew-tools{display:grid;gap:12px;padding:18px 0}.hebrew-tools label{font-size:.9rem;font-weight:800}.hebrew-tools input{max-width:420px;width:100%;padding:10px 13px;border:1px solid var(--rule);background:var(--wash);font:inherit;color:var(--ink);border-radius:6px}.hebrew-count{color:var(--muted);font-size:.88rem}.topic-pills{display:flex;flex-wrap:wrap;gap:7px}.topic-pills button{padding:8px 13px;border-radius:100px;border:1px solid var(--rule);background:white;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}.topic-pills button[aria-pressed=true]{color:white;background:var(--brand);border-color:var(--brand)}.headline{border-block-start:1px solid var(--rule);padding:14px 0}.headline h3{font-size:clamp(1.09rem,2vw,1.35rem);line-height:1.4;margin:4px 0 0}.headline h3 a{color:var(--ink);text-decoration:none;overflow-wrap:anywhere}.headline h3 a:hover{text-decoration:underline;color:var(--brand)}.headline-meta{color:var(--muted);font-size:.86rem;margin:0;display:flex;gap:8px;flex-wrap:wrap}.feed-status{margin:.7rem 0;color:var(--muted)}.hebrew-notes{border-block-start:1px solid var(--rule);margin-block:20px;padding-block:8px}.hebrew-link{margin-block:8px;font-size:.9rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#main-content">דילוג לתוכן</a>
+<header class="masthead"><div class="wrap masthead-inner">
+<nav aria-label="ניווט ראשי"><a href="./hebrew-news.html" aria-current="page">חדשות בעברית</a><a href="./news.html">חדשות AI</a><a href="./">יומן המודלים</a></nav>
+<a class="brand" href="./" aria-label="Tech Web" dir="ltr"><span>tech<span>web</span></span><i aria-hidden="true"></i></a>
+</div></header>
+<main class="wrap hebrew-main" id="main-content">
+<header class="page-head hebrew-intro"><div class="kicker"><bdi>TECH WEB</bdi> / האוסף היומי</div>
+<h1>חדשות בעברית</h1><p>כותרות מהמקור בכלכלה, מדע, טכנולוגיה וצרכנות.</p></header>
+<div class="hebrew-tools" id="filter">
+<div class="topic-pills" id="topic-pills" role="group" aria-label="סינון כותרות לפי מדור"></div>
+<label for="headline-search">חיפוש בכותרות</label>
+<input id="headline-search" type="search" placeholder="למשל: ריבית, חלל או ריקול" maxlength="120" autocomplete="off">
+<a class="hebrew-link" id="wide-search" href="https://news.google.com/?hl=he&amp;gl=IL&amp;ceid=IL%3Ahe">חיפוש רחב יותר בחדשות Google</a>
+</div>
+<div class="section-head"><h2 id="headlines">כותרות אחרונות</h2><span id="count" class="hebrew-count" role="status"></span></div>
+<p id="feed-status" class="feed-status" role="status">טוען כותרות…</p>
+<div id="hebrew-cards"></div>
+<details class="hebrew-notes"><summary>מאיפה הכותרות מגיעות?</summary><p>כותרות ממקורות נבחרים ומחיפוש בחדשות Google, ללא תרגום, תקציר אוטומטי או מודל AI. לכל כותרת מופיעים המקור ותאריך הפרסום שסופק. כותרות שנמצאו בחיפוש עשויות להיפתח דרך חדשות Google. האוסף אינו אימות של תוכן הכתבות.</p></details>
+<noscript>יש להפעיל JavaScript כדי לסנן את האוסף, או לפתוח את החיפוש בחדשות Google.</noscript>
+</main>
+<footer class="footer"><div class="wrap"><span><bdi>TECH WEB</bdi> / חדשות בעברית</span><a href="#filter">חזרה לחיפוש</a></div></footer>
+<nav class="mobile-dock" aria-label="ניווט תחתון"><div class="mobile-dock-inner">
+<a href="./hebrew-news.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M7.5 8.5h9m-9 4h9m-9 4h5"/></svg><span>חדשות בעברית</span></a>
+<a href="./news.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h9"/></svg><span>חדשות AI</span></a>
+<a href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 8.5 4.8L12 12.4 3.5 7.6 12 2.8Zm8.5 8.7L12 16.3l-8.5-4.8m17 4L12 20.3l-8.5-4.8"/></svg><span>יומן המודלים</span></a>
+<a href="#filter"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.6"/><path d="m14.6 14.6 4.2 4.2"/></svg><span>חיפוש</span></a>
+</div></nav>
+<script>
+(() => {
+ const labels={all:"הכול",economy:"כלכלה",science:"מדע",technology:"טכנולוגיה",consumer:"צרכנות"};
+ const select=document.querySelector("#topic-pills"), input=document.querySelector("#headline-search"), card=document.querySelector("#hebrew-cards"), state=document.querySelector("#feed-status"), count=document.querySelector("#count"), wide=document.querySelector("#wide-search");
+ const date = new Intl.DateTimeFormat("he-IL",{timeZone:"Asia/Jerusalem",dateStyle:"medium",timeStyle:"short"});
+ const make=(tag,s,c)=>{const n=document.createElement(tag);if(s)n.textContent=s;if(c)n.className=c;return n};
+ const safe=s=>{try{const u=new URL(s);return u.protocol==="https:" && !u.username && !u.password;}catch{return false}};
+ let category="all", data=null, loading=true;
+ const compact=s=>s.normalize("NFKC").toLocaleLowerCase("he").replace(/[״׳"'\u0591-\u05c7]/g,"").trim();
+ function render(){
+  const q=compact(input.value);
+  const terms=q.split(/\s+/).filter(Boolean);
+  const g=new URL("https://news.google.com/search");
+  g.search=new URLSearchParams({q:(input.value.trim()||labels[category])+ " when:3d",hl:"he",gl:"IL",ceid:"IL:he"});
+  wide.href=g.href;
+  for(const n of select.children)n.setAttribute("aria-pressed", String(n.dataset.category===category));
+  if(loading)return;
+  if(!data){state.textContent="לא הצלחנו לטעון את האוסף. אפשר להשתמש בחיפוש הרחב.";return;}
+  const valid=data.items.filter(x=>x&&Object.hasOwn(labels,x.category)&&typeof x.title==="string"&&typeof x.source==="string"&&safe(x.url)&&Number.isFinite(Date.parse(x.publishedAt)));
+  const rows=valid.filter(x=>(category==="all"||category===x.category)&&terms.every(t=>compact(x.title+" "+x.source).includes(t)));
+  count.textContent=rows.length+" כותרות";
+  const message=["בדיקה אחרונה: "+date.format(new Date(data.checkedAt))+"."];
+  if(data.sourceFailures?.length)message.push("חלק מהמקורות לא היו זמינים בבדיקה.");
+  if(Date.now()-Date.parse(data.checkedAt)>36*3600000)message.push("מוצגת המהדורה האחרונה שנשמרה.");
+  if(!rows.length) message.push("אין כותרות מתאימות באוסף.");
+  state.textContent=message.join(" ");
+  card.replaceChildren(...rows.map(x=>{
+   const a=make("article",null,"headline"), meta=make("p",null,"headline-meta");
+   const tag=make("span",labels[x.category],"company"), t=make("time",date.format(new Date(x.publishedAt))), source=make("span",x.source+(x.route==="search"?" · דרך חיפוש":""));
+   t.dateTime=x.publishedAt; meta.append(tag,source,t);
+   const h=make("h3"), link=make("a",x.title);
+   link.href=x.url;link.dir="auto";h.append(link);a.append(meta,h);return a;
+  }));
+ }
+ for(const [id,label] of Object.entries(labels)){const b=make("button",label);b.type="button";b.dataset.category=id;b.addEventListener("click",()=>{category=id;render()});select.append(b)}
+ input.addEventListener("input",render);render();
+ // A GITHUB_TOKEN data push does not retrigger branch-based Pages. Fetch the
+ // current public data directly, preserving the same-origin snapshot fallback.
+ const urls=["https://raw.githubusercontent.com/4pdara/Tech-web/main/data/hebrew-headlines.json","./data/hebrew-headlines.json"];
+ Promise.allSettled(urls.map(async u=>{
+  const r=await fetch(u,{cache:"no-cache",signal:AbortSignal.timeout(6500)});
+  if(!r.ok)throw Error("data");
+  const d=await r.json();if(!Array.isArray(d.items)||!Number.isFinite(Date.parse(d.checkedAt)))throw Error("schema");return d;
+ })).then(all=>{data=all.filter(x=>x.status==="fulfilled").map(x=>x.value).sort((a,b)=>Date.parse(b.checkedAt)-Date.parse(a.checkedAt))[0];loading=false;render()});
+})();
+</script>
+</body></html>

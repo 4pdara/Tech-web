@@ -34,7 +34,7 @@
  .wrap{width:calc(100% - 28px);max-width:calc(100% - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px) - 24px)}
  .masthead nav{display:none}.masthead-inner{min-height:58px;justify-content:flex-end}.brand{font-size:1.8rem}
  .mobile-dock{position:fixed;z-index:20;inset:auto 0 0;display:block;padding:4px max(9px,env(safe-area-inset-right,0px)) calc(4px + env(safe-area-inset-bottom,0px)) max(9px,env(safe-area-inset-left,0px));background:#fff;border-block-start:1px solid #dedbd7;box-shadow:0 -3px 18px #17191b16}
- .mobile-dock-inner{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;max-width:530px;margin-inline:auto}
+ .mobile-dock-inner{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;max-width:530px;margin-inline:auto}
  .mobile-dock a{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;color:#40454c;border-radius:8px;text-align:center;text-decoration:none;font-size:.78rem;line-height:1.2;font-weight:800;padding:3px;-webkit-tap-highlight-color:transparent}
  .mobile-dock a[aria-current=page]{background:#fbeddf;color:#8e320f}
  .mobile-dock a:focus-visible{outline-offset:0;outline-width:2px}
