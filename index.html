@@ -108,99 +108,6 @@
     ]
   },
   {
-    "id": "ai2-specter3",
-    "company": "Ai2",
-    "name": "SPECTER3 (Small / Base / Large / Late)",
-    "releasedAt": "2026-12-08",
-    "description": "ארבעה מודלי Embedding באנגלית לאיתור מאמרים, פטנטים ומקורות רלוונטיים. לא מודלי צ׳אט.",
-    "highlights": [
-      "Small ‏270M, Base ‏0.6B ו-Large ‏4B מייצגים כל מסמך בווקטור אחד. Late ‏0.6B שומר וקטור לכל טוקן, במחיר של אינדקס גדול יותר.",
-      "עם המודלים שוחררו קוד, נתונים ומבחן SPECTER-Bench."
-    ],
-    "performance": [
-      "ב-SPECTER-Bench של Ai2, ‏Base קיבל 0.828 nDCG@10 על פני 54 מערכי דירוג לעומת 0.721 ל-SPECTER2. בחיפוש על 48 מערכים, Base הגיע ל-82.4% Recall@100, Large ל-83.8% ו-SPECTER2 ל-67.1%. לא נמצאה תוצאה מקבילה ב-Artificial Analysis."
-    ],
-    "availability": [
-      "משקולות Apache-2.0 להורדה והרצה מקומית. הדרישות משתנות לפי גודל המודל והאינדקס; לא פורסם מינימום אחיד.",
-      "לא נמצאו GGUF מאומת או תמיכה מאומתת ב-llama.cpp, ב-LM Studio וב-Ollama לגרסה זו."
-    ],
-    "tags": [
-      "open",
-      "local"
-    ],
-    "links": [
-      {
-        "label": "הכרזה ותוצאות",
-        "url": "https://allenai.org/blog/specter3"
-      },
-      {
-        "label": "Small",
-        "url": "https://huggingface.co/allenai/specter3-small"
-      },
-      {
-        "label": "Base",
-        "url": "https://huggingface.co/allenai/specter3-base"
-      },
-      {
-        "label": "Large",
-        "url": "https://huggingface.co/allenai/specter3-large"
-      },
-      {
-        "label": "Late",
-        "url": "https://huggingface.co/allenai/specter3-late"
-      }
-    ],
-    "benchmarks": [
-      {
-        "title": "דירוג תוצאות חיפוש",
-        "sourceLabel": "Ai2 - בדיקת המפתחת",
-        "sourceUrl": "https://allenai.org/blog/specter3",
-        "note": "SPECTER-Bench, ממוצע על 54 מערכי דירוג. ערך גבוה יותר עדיף.",
-        "max": 1,
-        "unit": "nDCG@10",
-        "variants": [
-          "SPECTER3-base",
-          "Harrier-0.6B",
-          "SPECTER2"
-        ],
-        "metrics": [
-          {
-            "name": "nDCG@10",
-            "scores": [
-              0.828,
-              0.792,
-              0.721
-            ]
-          }
-        ]
-      },
-      {
-        "title": "איתור מסמכים רלוונטיים",
-        "sourceLabel": "Ai2 - בדיקת המפתחת",
-        "sourceUrl": "https://allenai.org/blog/specter3",
-        "note": "SPECTER-Bench, ממוצע Recall@100 בחיפוש על 48 מערכים עם מאגר מועמדים מלא.",
-        "max": 100,
-        "variants": [
-          "SPECTER3-large",
-          "SPECTER3-base",
-          "Harrier-0.6B",
-          "SPECTER2"
-        ],
-        "metrics": [
-          {
-            "name": "Recall@100",
-            "scores": [
-              83.8,
-              82.4,
-              79.6,
-              67.1
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
     "id": "google-nano-banana-3",
     "company": "Google DeepMind",
     "name": "Nano Banana 3",
@@ -1530,11 +1437,15 @@
     "id": "amphionlive-duplex-paper-2026-12-09",
     "date": "2026-12-09",
     "category": "research",
-    "status": "דוח טכני ועדכון הדגמה",
-    "title": "AmphionLive פרסמה דוח על סוכן קולי שמקשיב בזמן דיבור",
-    "summary": "הדוח מתאר סוכן שמקבל הפרעות תוך כדי דיבור ומעביר משימות ארוכות לסוכן נוסף. הצוות גם עדכן את ההדגמה. חבילות המשקולות 0.6B, ‏1.7B, ‏4B ו-9B פורסמו קודם.",
+    "status": "עדכון הדגמה",
+    "title": "AmphionLive עדכנה את ההדגמה של סוכן קולי שמקשיב בזמן דיבור",
+    "summary": "בהדגמה המעודכנת, הסוכן הקולי נותן יותר עדכוני התקדמות בזמן שסוכן הקוד עובד, ואפשר לצפות בממשק הקוד מתוך השיחה. המשקולות והדוח הטכני פורסמו קודם.",
     "impact": "ב-Full-Duplex-Bench 1.0 מחברי המחקר מדווחים על שנייה בממוצע לתגובה ו-4.2% קטיעות מוקדמות ב-9B. זהו מבחן המחברים, לא מדידה של Artificial Analysis.",
     "links": [
+      {
+        "label": "עדכון ההדגמה ב-GitHub",
+        "url": "https://github.com/AmphionTeam/AmphionLive/commit/9d379edc2bd61b9c4f69bea967d635d9265f5ebc"
+      },
       {
         "label": "דוח המחקר",
         "url": "https://arxiv.org/abs/2612.13684"
