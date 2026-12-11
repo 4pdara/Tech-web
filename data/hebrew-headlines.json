@@ -1,18 +1,175 @@
 {
-  "checkedAt": "2026-12-10T20:56:58+00:00",
+  "checkedAt": "2026-12-11T23:19:27+00:00",
   "available": [
     "consumer",
     "economy",
     "science",
     "technology"
   ],
-  "sourceFailures": [
-    {
-      "category": "science",
-      "source": "הידען"
-    }
-  ],
+  "sourceFailures": [],
   "items": [
+    {
+      "title": "נשיא הפד של שיקגו מזהיר שהאינפלציה בארה\"ב מחמירה",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SbExXRXRMRGlZeUMtaWxoUVAzMUFFVk9BMjF6ZjEtNVdReV94QjY2NTZCTTU0STJuVEIwcUlsT0g3bDNnLVJIWUVuUjBGV1BFUjVCNDJoVHI4OEcxb010N2piQnc5ai03Qjg3WTc4el8?oc=5",
+      "source": "ביזפורטל",
+      "domain": "bizportal.co.il",
+      "publishedAt": "2026-12-11T17:55:00+00:00",
+      "category": "economy",
+      "route": "search"
+    },
+    {
+      "title": "חוב אשראי פרטי של 107 מיליארד דולר בארה\"ב יגיע לפירעון ב-2027",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wYW1ySU9FcnZNbnZ1eF9xeVFUekw5d0JQWHpVLWc2eVFHR3pLNE1Ca1BPcmZZanBYelJiVklCUUtFNzdPVzVuRmx2aE5SZmNkdHFoVUZGWlBiSEdWNHE5Q09kSlkwd0Y5bkxMR19zSXg?oc=5",
+      "source": "ביזפורטל",
+      "domain": "bizportal.co.il",
+      "publishedAt": "2026-12-11T15:15:00+00:00",
+      "category": "economy",
+      "route": "search"
+    },
+    {
+      "title": "Airbnb עולה 3.6% בטרום המסחר אחרי שדרוג של ג'יי פי מורגן",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNdDNGcDR1aWJiZ2Z1Mm45aGNXczVXZFpMTTNLYWpSN1BuUERqWG81TU42ZlRoQkdMejVPblM3VzlPVXhHQlFUVlVrdnkySjVTYkxnczI5M2pZMm5sZGFXSmdyY21mS0ItUWxCaVk0dHo?oc=5",
+      "source": "ביזפורטל",
+      "domain": "bizportal.co.il",
+      "publishedAt": "2026-12-11T13:38:00+00:00",
+      "category": "economy",
+      "route": "search"
+    },
+    {
+      "title": "הארטנט נשאר הגנתי עד שהבנקים המרכזיים יפנו להורדות ריבית",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NdWxlYnJ4SVhjenYyZ1hKakZ0NFNRd25ySU1PbzRKU1RpYS1nWjBPckhjNW55NXhKSGthYjFFa1M5c282NUxLUFhGVk9zRTI5SnlkZXpOMWdpLWxVeW5yOFoydGhjZ25INjVQbl9Pb24?oc=5",
+      "source": "ביזפורטל",
+      "domain": "bizportal.co.il",
+      "publishedAt": "2026-12-11T13:04:00+00:00",
+      "category": "economy",
+      "route": "search"
+    },
+    {
+      "title": "המקלדת של הילדות שלנו שולטת עכשיו בסוכני AI",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPXzFnYlpWdDdUaFlEWUd4S2h3Q1E3WW52YWZTeGI4OEpBTWI4cVhmd3hMS1lxSDVqb3lMcTlYWUkyc0U2NkhyX3VFTGJTdFllMmtneXlwS09lbGpkVkdDUm1NYTh2bGtJNS11QzhhbWY4bkV2R1Rqc2hXTDNzbXJXNjA0MDVfWUJJbTlESVpoR2hiZVNDT2c?oc=5",
+      "source": "גיקטיים",
+      "domain": "geektime.co.il",
+      "publishedAt": "2026-12-11T12:27:54+00:00",
+      "category": "technology",
+      "route": "search"
+    },
+    {
+      "title": "המהלך הראשון של שר הביטחון ליברמן: החזרת צווי המעצר המנהליים | פרסום ראשון",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbHlKbFp3MDM2bUlVakJHazJXSHlBaG5Pb3dqSHZiUDBDdk5pU202UzI4MFk1X3EyZWkzZ2NhSWgzNF9YYTZQcnhFaTVtSmVJVFFKaENaY2Rnc1RJQnN4YmtWenpXcTl4eVYyUXVfUGVVZ19PS2VEQ2YwM0RqcGFJdw?oc=5",
+      "source": "mako",
+      "domain": "mako.co.il",
+      "publishedAt": "2026-12-11T12:01:00+00:00",
+      "category": "consumer",
+      "route": "search"
+    },
+    {
+      "title": "600 דולר בחודש?! בכלכלה מהגדולות בעולם ממש לא כדאי לצאת לפנסיה - בעולם - TheMarker",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORmV5Rk1VQ2FQeDkzeHpaUnZHTnkwbFh0cFRNSlE0R3dwdGs3Z25RTEtwOEVsZnZtUUthajRzMUltbzZNcVBuY3V4WHNFemYwX3BZdTk1eGlHLXF0dFZpZUx6cW1VcTY0bjYtblVGay1YVFhlY1dOcHdiTWRtd1ZNTXhMY1M4YVJveEh0cktFNVFuNXJtS0hnMDBCczdfcUZLcDBMUlQtNA?oc=5",
+      "source": "TheMarker",
+      "domain": "themarker.com",
+      "publishedAt": "2026-12-11T11:56:00+00:00",
+      "category": "economy",
+      "route": "search"
+    },
+    {
+      "title": "משכנתא ל-40 שנה חוסכת 550 שקל בחודש, אבל עולה עוד 382 אלף שקל בריבית",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PdVkwd1JKVjNSQkhxamRaR2FuckVFNVZDZXg0UW9MWWhmckF4Sy1FdFRYLWpDckRWVk8wNm5PcEc1ZmVIbl9ud21oZ2loUUw1MHJTanR1MXotNHBJbVh0RV9KdGxlLWNPNUJKcGYtZEVQUQ?oc=5",
+      "source": "ביזפורטל",
+      "domain": "bizportal.co.il",
+      "publishedAt": "2026-12-11T11:37:00+00:00",
+      "category": "economy",
+      "route": "search"
+    },
+    {
+      "title": "התוצר של בריטניה נעצר באוקטובר אחרי צמיחה של 0.2% בספטמבר",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rTkR6UVBpY3RPYjRlVVNEU29JQUVScER3NEVSOFh2TU1fbDAxR3JrZWd6ZTZCZl9LZ20wWjYzNFhoUkF2WS14eXdMYkFCWU55VjZGT3A0RGlJc3pmVjBUS2Q3Yk95UkxJYlRqa0Z1dFM?oc=5",
+      "source": "ביזפורטל",
+      "domain": "bizportal.co.il",
+      "publishedAt": "2026-12-11T10:17:00+00:00",
+      "category": "economy",
+      "route": "search"
+    },
+    {
+      "title": "אחרי הזינוק אתמול - הדולר נופל בשווקים בעולם; בישראל על 3.32 שקלים",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42dVRxd0c5eVVZbklseEp3RWlwUUlobDgzUXEtMDc0UFl5cXd4eHFFRl9Lb0JHVkZUMGFsdGpOYk5Na3ZHY2FoSnMzaXdlbFlmZS03Nk5DZklHbEJ0LXFleHNqYw?oc=5",
+      "source": "כלכליסט",
+      "domain": "calcalist.co.il",
+      "publishedAt": "2026-12-11T09:31:00+00:00",
+      "category": "economy",
+      "route": "search"
+    },
+    {
+      "title": "אבק המאדים עלול לסכן אסטרונאוטים: חלקיקים זעירים יכולים לחדור עמוק לריאות",
+      "url": "https://www.hayadan.org.il/mars-ultrafine-dust-astronauts-spacesuits-perseverance",
+      "source": "הידען",
+      "domain": "hayadan.org.il",
+      "publishedAt": "2026-12-11T09:00:00+00:00",
+      "category": "science",
+      "route": "rss"
+    },
+    {
+      "title": "ריקול לעוגת הגזר של דודו אוטמזגין: רכיבי חלב לא סומנו על האריזה",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80SDhSVXhoaWRHaUZTQ1dCdTJCRVU2V05GTTNjYmlHV2tlUkV5LTN5UW9RRnBtWDg0LWMzOTV5enloM0xrLWhhUldUWUVpamJqUGRhUUhoV0Z0NnFoRkxTdkNYVEZUV2MtTTJnY3BDcVBDTFE?oc=5",
+      "source": "mako",
+      "domain": "mako.co.il",
+      "publishedAt": "2026-12-11T07:52:00+00:00",
+      "category": "consumer",
+      "route": "search"
+    },
+    {
+      "title": "מטא חוסמת את סוכן ה-AI של אינסטינקט בווטסאפ",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hV1pqZzAtc1J4TDJfN2tLUzd0YjFzSzB0U2p6MFNfZ0lpWkpNdE83elU2aXJ2MkpjSFlHS0IxQnROb3lqRUw0aVZmLV9KQ21YaklUeTZLUFZsUFo5dkIyY3hFdTNrTWhHYVlB?oc=5",
+      "source": "כלכליסט",
+      "domain": "calcalist.co.il",
+      "publishedAt": "2026-12-11T07:52:00+00:00",
+      "category": "technology",
+      "route": "search"
+    },
+    {
+      "title": "סמסונג הכריזה על כונן ה-SSD החיצוני P7 Wanderer עם טבעת מגנטית וחיבור USB4",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XSFM2V2x1UkYydkJaSnhVWWtpSzJtaGthamNPVDgyOUVkOHhhckpWZFZZTTc5eTFsRXZYQ0NsVE9EOFRJanJGLW4xY1FYUDV4TW9aTklrLUdhRzNta1RpYjEtTnBBMWZR?oc=5",
+      "source": "Gadgety",
+      "domain": "gadgety.co.il",
+      "publishedAt": "2026-12-11T07:46:40+00:00",
+      "category": "technology",
+      "route": "search"
+    },
+    {
+      "title": "\"נער הליווי\" והישראלי שחשוד בהונאת מאות אמריקנים במיליוני דולרים",
+      "url": "https://www.ynet.co.il/economy/article/h1vvizkemx",
+      "source": "ynet כלכלה",
+      "domain": "ynet.co.il",
+      "publishedAt": "2026-12-11T07:08:27+00:00",
+      "category": "economy",
+      "route": "rss"
+    },
+    {
+      "title": "העלים יותר מ-2 מיליון שקל הכנסות - ולא ייכנס לכלא",
+      "url": "https://www.ynet.co.il/economy/article/h1m7tcdxxg",
+      "source": "ynet כלכלה",
+      "domain": "ynet.co.il",
+      "publishedAt": "2026-12-11T07:07:56+00:00",
+      "category": "economy",
+      "route": "rss"
+    },
+    {
+      "title": "מענקי ERC Consolidator 2026: אחד-עשר חוקרים מחמישה מוסדות בישראל זכו במענקים",
+      "url": "https://www.hayadan.org.il/erc-consolidator-grants-israel-2026",
+      "source": "הידען",
+      "domain": "hayadan.org.il",
+      "publishedAt": "2026-12-11T07:00:00+00:00",
+      "category": "science",
+      "route": "rss"
+    },
+    {
+      "title": "שירת המדע : פרס עידוד היצירה למדענים ע\"ש עופר לידר",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeDlIdmlBTmMzaXdYcTZXNnN1d0NMXzdMb0czVl9sS0hkeFgxSEwydzd5Qk9SWUZlMmxZc092R3lzb1hoM3FoajhmQk5wZTJaUG9PODF5UVRKR1VTaDQ5Qnk0QS1obEJKcWQwdUtpNXp4el9FUnkwRm9mZGFIYXRvLTBad1h5RHBxYWZMT21BTWRlcE5XZWFKVVRjcldYUURNQnBsYnFRZkppSFBnU0Iw?oc=5",
+      "source": "Weizmann Institute of Science",
+      "domain": "weizmann.ac.il",
+      "publishedAt": "2026-12-10T21:08:12+00:00",
+      "category": "science",
+      "route": "search"
+    },
     {
       "title": "לאחר חמש שנים: נדחתה התביעה הייצוגית נגד שופרסל בעקבות הפעלת האתר המוזל לציבור החרדי - קמעונות וצרכנות - TheMarker",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ3h5bGtMbnljUkp5azZOV2VaNktSRmxKRUk3UnE2bzVFNU81OVpPUXEtazE5LVJhQUlHMXhtRGJlZWIwaEVNTWFSck05djU2RHFrRktPYUdfRmR2TjFzZ1Nwck5GMmR1QlF4a05VWFhtQTlaOGpFSHNJN3V5Y3I5OUwybWIyZFo5Z3ZnblpNYl81WGtUNXljTjNfbkVzR2dob3VTbg?oc=5",
@@ -20,24 +177,6 @@
       "domain": "themarker.com",
       "publishedAt": "2026-12-10T20:06:00+00:00",
       "category": "consumer",
-      "route": "search"
-    },
-    {
-      "title": "משקיע חיצוני ייקח 60% ממידאס ב-45 מיליון שקל ויממן את תשלום האג\"ח",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82b19MOEZ3UDU3R0R0THRDV0FfMW1WbnBuQUticnU3bnNNV3NTTThDRHFVM2V5SEdRTEREY3g5Y1Y2b2d0cEk4dHg2OU80bGUwLTBSQjVNaENhUE4yelRtRjkxM3h4b2lUTjZSR0F1UXg?oc=5",
-      "source": "ביזפורטל",
-      "domain": "bizportal.co.il",
-      "publishedAt": "2026-12-10T19:43:00+00:00",
-      "category": "economy",
-      "route": "search"
-    },
-    {
-      "title": "התקררות בשוק החוב: גם סלקום מגייסת בריבית המקסימום",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54R0VEUVFVeFgydC11bXRWcm5YWHNfQ08tdzBIb25fMXpIUDFuWVJRR1ppUUNNTk9kVEwwMXFYdndWVHMwV1hWX0xnVWo1QVJmZ21NR2lxM19DSHhlalNBX1hmQUVwUQ?oc=5",
-      "source": "ביזפורטל",
-      "domain": "bizportal.co.il",
-      "publishedAt": "2026-12-10T19:38:00+00:00",
-      "category": "economy",
       "route": "search"
     },
     {
@@ -68,24 +207,6 @@
       "route": "search"
     },
     {
-      "title": "רגע לפני השבעת הממשלה - הדולר מתחזק ל-3.30 שקלים",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BeUV4RzlGYXk5QjVEa2lUQjhtT25RaWVITUNKU1V0dTJoa2pnX0duMEhvd2hPYTBTX1MtUUJEUWVRWkVwOG9ZV1FZUEpoVXFDVzhRRWlhaC1sVXg4UXY0R0ln?oc=5",
-      "source": "כלכליסט",
-      "domain": "calcalist.co.il",
-      "publishedAt": "2026-12-10T15:33:00+00:00",
-      "category": "economy",
-      "route": "search"
-    },
-    {
-      "title": "איפה הבתים בארה\"ב יתייקרו ב-2027, ואיפה המחירים יירדו",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MV25YcDBoWjRjQmlIcHoxZVdyWVNlXzBnOFRacktjMUFIN0pBZFBYSFRpbkxQS2tDazJNeVJXTUdJcjNQVVVncFRIZVljdnN0UkxlOU1yWmVQYlNiV2VQeEQzN1ZjbDMzYzM5c2lB?oc=5",
-      "source": "ביזפורטל",
-      "domain": "bizportal.co.il",
-      "publishedAt": "2026-12-10T15:18:00+00:00",
-      "category": "economy",
-      "route": "search"
-    },
-    {
       "title": "עידן חדש בתצפיות החלל: נאס\"א חושפת את תצפיות הבכורה של טלסקופ החלל רומן",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ta3ZCREhfeGxxUjc4a1lxN3ZObHh6ejM4am53NEV3RnFNYUR4Z19XVXZxejQwRmpCNGc5c3M3ejE5aVVsNFpKT0FmcXEyR0YxWVpvTA?oc=5",
       "source": "סוכנות החלל",
@@ -113,12 +234,12 @@
       "route": "search"
     },
     {
-      "title": "האינפלציה בארה\"ב על 3.7%: מחירי הדלק יורדים, המזון והדיור ממשיכים להתייקר",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtVlhZamN2VnhOcFhGeTloakxzcGk2dkNrTHlQbTNYRDBJNHpTTDYwVDV3T0t2aU9JOXVYbVFwSmxWYUd0TlduT2JXa3YzaUFMbUFmLUZqOVcwcm91dWlkSFNfZTA0RW5hbHF1YTRNeFE?oc=5",
-      "source": "ביזפורטל",
-      "domain": "bizportal.co.il",
-      "publishedAt": "2026-12-10T13:46:00+00:00",
-      "category": "economy",
+      "title": "ה-AI לא שבר את ההצפנה. הוא שבר את לוחות הזמנים של ההנהלה",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzLUhnemg3cUl4Rm8wNWNlU2EtLUF1NmhFN050VE1fU004X19vaFlpZG9fRGpVejdGbWN2RlBEN2hrTnhic2doWHNkQ0E5M29YSVRid3FmS3daRTV4cHFvdzJlR0h1bnM4?oc=5",
+      "source": "כלכליסט",
+      "domain": "calcalist.co.il",
+      "publishedAt": "2026-12-10T12:45:00+00:00",
+      "category": "technology",
       "route": "search"
     },
     {
@@ -131,30 +252,12 @@
       "route": "rss"
     },
     {
-      "title": "בורסת ת\"א - אופציות ת\"א 35",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50NE5fb05RLVNhNnpOTTQxRkpNLXlhSEFvVGVRV25DekVxQ0FtVzQ5cE5VVjd6Nm1OOEFJbGRXT0wweXdSSWItV0hyYWEyRzNmRENoMUdwaTlva09haURHVUJDN280U1lQS0NZSTlONVpEYmxza2JtM0Q3RGFSUQ?oc=5",
-      "source": "גלובס",
-      "domain": "globes.co.il",
-      "publishedAt": "2026-12-10T12:16:52+00:00",
-      "category": "economy",
-      "route": "search"
-    },
-    {
       "title": "מהפכת העמלות בביט: המדריך המלא להתייקרות שתיכנס לתוקף בינואר",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PWERwZFdIdV9IWHl5TGxSanFiYzRWUm04RmFMdUltTnNpMER1QjBkM1ZPelRpU3BHS1NRN3dHNUNJUS0xdVBmVjVvTEhIRU5DWTU4Tmg4QzVCZlRtMWRVVE1DX1lqWnZEVWlSQWpKRUNEcjdPRHd3bHpZTQ?oc=5",
       "source": "mako",
       "domain": "mako.co.il",
       "publishedAt": "2026-12-10T12:13:00+00:00",
       "category": "consumer",
-      "route": "search"
-    },
-    {
-      "title": "האם שוק האג\"ח מתקרר: מזרחי טפחות ואדגר גייסו בריבית המקסימום",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96a1Z6eWdxZy0welV3Q2dvVWVpdGtRS2EwckRKNmpRMGZOcllVR0R5cjluRVRVNWRMMEpLTHlWeENhN3Zja2ZjMWUxR19YZHpIeDBMTHlSUnlQSUtZbHFmSWdXUGdqUQ?oc=5",
-      "source": "ביזפורטל",
-      "domain": "bizportal.co.il",
-      "publishedAt": "2026-12-10T12:01:00+00:00",
-      "category": "economy",
       "route": "search"
     },
     {
@@ -167,11 +270,11 @@
       "route": "search"
     },
     {
-      "title": "קלוד ימצא אפליקציות שבנו הקולגות שלכם",
+      "title": "גיקטיים | קלוד ימצא אפליקציות שבנו הקולגות שלכם",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfQ3ZBckc0ekRzdmZkeXdsbXRpcTRnTlNCLWJOZ2tSZjNmdjJPU0cyX3I5QTA4SE5hbGNielg2NFJWM3hWNG8tMmpLZERCZmJfM242U1RrWGtfSFB1a0VvUTlXOHFNWXMwMGc?oc=5",
       "source": "גיקטיים",
       "domain": "geektime.co.il",
-      "publishedAt": "2026-12-10T11:01:42+00:00",
+      "publishedAt": "2026-12-10T11:09:55+00:00",
       "category": "technology",
       "route": "search"
     },
@@ -226,6 +329,15 @@
       "source": "כלכליסט",
       "domain": "calcalist.co.il",
       "publishedAt": "2026-12-10T10:09:00+00:00",
+      "category": "technology",
+      "route": "search"
+    },
+    {
+      "title": "איזו קונסולה לקנות? PS5, Xbox, Switch 2, Steam Deck ומחשבי כף היד (דצמבר 2026)",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4QjhrTUNTYVYwNndwSzQ4dDBvUVU4UnN1UERGTU9qdXBHdHdacUFHY0xFeGJsc0FvNWZMRm5KOHlObFZwVTJXZGQwU1lzWkRjMEhrd1BWS0I3YmhMWURUNEQyRjQyc2c?oc=5",
+      "source": "HWzone",
+      "domain": "hwzone.co.il",
+      "publishedAt": "2026-12-10T10:03:57+00:00",
       "category": "technology",
       "route": "search"
     },
@@ -294,21 +406,12 @@
     },
     {
       "title": "מראה בזמן: חוקרי הטכניון הדגימו לראשונה החזרה בזמן של אור",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb1E0ZmNvWEhKdUk2Ql9lVy00bS1tUTFKUUFmWWt0NkFZYWdBNmJzakpBLTI5QmtSTjRaQlBVaS1US0pkMm1DOUw5dzdDSlBEd20zOWVjVGFIOG0yTDVESmpYSFRrR3BXRWllaDMxcDRzMUI3c2xVLVJfOGs4aGVpUVpuaw?oc=5",
-      "source": "Hayadan",
+      "url": "https://www.hayadan.org.il/technion-time-reflection-light-optical-frequencies",
+      "source": "הידען",
       "domain": "hayadan.org.il",
-      "publishedAt": "2026-12-10T06:00:19+00:00",
+      "publishedAt": "2026-12-10T06:00:00+00:00",
       "category": "science",
-      "route": "search"
-    },
-    {
-      "title": "“גם לי רעדה היד כשנתתי לסוכן AI את כרטיס האשראי שלי\"",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rV0p1aW0zTG1GMXFKaHFQTkJtbVZUWHBKc3VnblhaeXdjaEhVem9nT1VsZ3JfXzNpYjN3RTdFd0VQUzVObmhpX2hDaUN5U1BxZ1B5SS02ZTNkNmdHNXlGRVBVdDJOV3Fl?oc=5",
-      "source": "כלכליסט",
-      "domain": "calcalist.co.il",
-      "publishedAt": "2026-12-10T04:00:00+00:00",
-      "category": "technology",
-      "route": "search"
+      "route": "rss"
     },
     {
       "title": "משלם את המחיר: שכרו של ג'נסן הואנג באנבידיה קוצץ לדולר אחד בשנה",
@@ -316,33 +419,6 @@
       "source": "ynet כלכלה",
       "domain": "ynet.co.il",
       "publishedAt": "2026-12-10T03:42:09+00:00",
-      "category": "economy",
-      "route": "rss"
-    },
-    {
-      "title": "סוכני ה-AI של OpenAI מקבלים מייל",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02TldUaTBzNlBHMkhLd205Z1NDWk9uak8wc2tUR251MTdGOVpvVDJQdW02ZGVCcGRLaXpjYS10TnlTczk3MTlQdk9CRjhxWkpob3ItMl91MUJQYmFKb2VjRw?oc=5",
-      "source": "גיקטיים",
-      "domain": "geektime.co.il",
-      "publishedAt": "2026-12-09T23:47:47+00:00",
-      "category": "technology",
-      "route": "search"
-    },
-    {
-      "title": "וול סטריט ננעלה בשינויים קלים בלבד אחרי העלאת הריבית בארה\"ב",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pV0E3b0IwVGdpcGZqTWpVakxhekJkR2ZxMXg4OUI0ekRHaElHVU9EM1NRTklIbzQ4bmR5U2l0VmNxaktFVlZKeDlXYW93ZEUwQ1p6Y1dibG9JcV84b1NWRUxTRnNsV0Vn?oc=5",
-      "source": "גלובס",
-      "domain": "globes.co.il",
-      "publishedAt": "2026-12-09T23:24:21+00:00",
-      "category": "economy",
-      "route": "search"
-    },
-    {
-      "title": "רכשו ב-65 אלף דולר את \"שמלת הנקמה\" של הנסיכה דיאנה - מכרו אותה ב-5.8 מיליון",
-      "url": "https://www.ynet.co.il/economy/article/byhwonvlxx",
-      "source": "ynet כלכלה",
-      "domain": "ynet.co.il",
-      "publishedAt": "2026-12-09T20:34:36+00:00",
       "category": "economy",
       "route": "rss"
     },
@@ -362,24 +438,6 @@
       "domain": "engineering.tau.ac.il",
       "publishedAt": "2026-12-09T17:01:56+00:00",
       "category": "science",
-      "route": "search"
-    },
-    {
-      "title": "אסוס לישראלים: קנו בשקלים בלבד",
-      "url": "https://www.ynet.co.il/economy/article/h1qopedg7g",
-      "source": "ynet כלכלה",
-      "domain": "ynet.co.il",
-      "publishedAt": "2026-12-09T16:21:45+00:00",
-      "category": "economy",
-      "route": "rss"
-    },
-    {
-      "title": "מיקרוסופט מתקנת את מצב השינה במחשבי Windows 11",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1abndkX0pvbHpmaS1Vc3VlUGluZ19HSWprZlh6SnpXOXVQM2tJcDJiMlpZX1ZEeDBOZmllV1g1UXRscWF6WVFpa3hhR1hiM2JOcVVtMUZJOVh4by15azBYa0dqMEdiV09KWTVqVkNHYzZKWjNkZG05Zg?oc=5",
-      "source": "HWzone",
-      "domain": "hwzone.co.il",
-      "publishedAt": "2026-12-09T16:00:00+00:00",
-      "category": "technology",
       "route": "search"
     },
     {
@@ -434,78 +492,6 @@
       "domain": "ynet.co.il",
       "publishedAt": "2026-12-09T05:06:32+00:00",
       "category": "consumer",
-      "route": "search"
-    },
-    {
-      "title": "הגיע הזמן: לראשונה נצפתה \"החזרת זמן\" של אור | קבוצת המחקר של מוטי שגב",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGlBV21oVFp2c0xGRFEyU0dBWlh0UTBUc3F1XzNOUmtna3JMTEFuRlFITUwyU2lzWHctZ25hSHlUS2ZJdnNYNFp0TXNpZUdMc2p6V05YZmZWMzJTS0tTSXVWRG1neDJNU09qRlpLczJaTVo1QzY3elpCMkNyS3YwWFZkaXdHb0FVN1YyOFYtNGlSM1FPV000T0ZYalFvQmlBLTZCZXFHR3R3cE9QajQ4Z3czVUxvR1FpQ0c2YldjcENGUQ?oc=5",
-      "source": "Physics Department Technion",
-      "domain": "phys.technion.ac.il",
-      "publishedAt": "2026-12-08T21:34:42+00:00",
-      "category": "science",
-      "route": "search"
-    },
-    {
-      "title": "מהרעיון במעבדה אל מדף הסופרמרקט: ביקור בתעשיית הביוטק והפוד-טק הישראלית",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UTkdrdjAxTzZhb01JSmhNbnZWZjIxYzQ0UjlKUUpmdUt5Q255SkdURVRXaVpvWVVxcjd5RkZITEZJRXh6LUxwMy02ek9BRVRXQldsR2NRcnVLQWJyUVE?oc=5",
-      "source": "הפקולטה למדעי החיים",
-      "domain": "lifesci.tau.ac.il",
-      "publishedAt": "2026-12-08T18:34:54+00:00",
-      "category": "science",
-      "route": "search"
-    },
-    {
-      "title": "iOS תקועה ב-2007, אז אפל מהמרת על חנות סוכני AI",
-      "url": "https://www.ynet.co.il/digital/technews/article/bjhmpqsxml",
-      "source": "ynet דיגיטל",
-      "domain": "ynet.co.il",
-      "publishedAt": "2026-12-08T15:37:58+00:00",
-      "category": "technology",
-      "route": "rss"
-    },
-    {
-      "title": "כך הפכו צ'אטבוטי ה-AI לחלק ממאגר הנשק של הטרור האיסלמי",
-      "url": "https://www.ynet.co.il/digital/technews/article/rjiyddsxxg",
-      "source": "ynet דיגיטל",
-      "domain": "ynet.co.il",
-      "publishedAt": "2026-12-08T11:33:46+00:00",
-      "category": "technology",
-      "route": "rss"
-    },
-    {
-      "title": "טלסקופ החלל גאיה חשף 23 חורים שחורים רדומים חדשים ומפה של 2.8 מיליארד עצמים",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LSUdBaXBHODZpVUwyN25Rc2UyMXp4NmxZQlBnbkViR3VYazIzVWVXeGFnQVdKeTliUVN1OHJRZlloWE5wZ2FTaDZvNElCRmtkZXA5VUVsR1dOMU1sYlp4bEJzZmtySFVSRVRNbld2d2k3RjJ5YndUMw?oc=5",
-      "source": "Hayadan",
-      "domain": "hayadan.org.il",
-      "publishedAt": "2026-12-08T10:01:31+00:00",
-      "category": "science",
-      "route": "search"
-    },
-    {
-      "title": "מזלזול להערכה: איך השתנה המבט של חוקרי המערב על ההוגים של מצרים והעולם הערבי",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80OVhtVFB4ZS1ERTY4dGtfUDNOQkhXM2M1bElWWTQ5VkxZSXlWMTc1YkhCTWpoWkluMjlxY3RxbjZIV3NhQjZzMFlVWE5Qd0ladFdpNDFCakw?oc=5",
-      "source": "Hayadan",
-      "domain": "hayadan.org.il",
-      "publishedAt": "2026-12-08T08:02:48+00:00",
-      "category": "science",
-      "route": "search"
-    },
-    {
-      "title": "המדריך המלא לגל ההתייקרויות של 2027: על מה תשלמו יותר בשנה הבאה?",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuZGFnamxaNExza1ZEWFZ5bXMtRTAyd2NCSGlNdnkweUIwTUdWN0dRTUdUTlRBOXVrYk1EczRyXzZhd1lsbkRFTUZfU1hzWEZjRVVKTmtmZFhEd3Jvc1JwNVJkWFA2aHhyN2l3Z1lGMHJxcjYwVFJB?oc=5",
-      "source": "mako",
-      "domain": "mako.co.il",
-      "publishedAt": "2026-12-08T04:00:00+00:00",
-      "category": "consumer",
-      "route": "search"
-    },
-    {
-      "title": "נאס״א חשפה את התמונות הראשונות של טלסקופ החלל רומן",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB1V2pXNTRjMFN1YXNKTGJGWlNPQmQyZi1JUnVLSVZoeGh4RTBCYVd5QmxXS2w4MnBMRVdQOUxXa0N2V0x5a19wWHEtYU5UcExtTTRLay15TWduRXlSRGRwNklId1I4bFprLU8yRGhn?oc=5",
-      "source": "Hayadan",
-      "domain": "hayadan.org.il",
-      "publishedAt": "2026-12-07T21:49:38+00:00",
-      "category": "science",
       "route": "search"
     }
   ]
