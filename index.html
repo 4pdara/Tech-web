@@ -3,7 +3,280 @@
 <script id="models-data" type="application/json">
 <!-- MODELS:START -->
 [
-  {
+{
+  "id": "google-gemini-transcribe-1",
+  "company": "Google DeepMind",
+  "name": "Gemini Transcribe 1",
+  "releasedAt": "2026-12-10T17:00:00Z",
+  "description": "מודל תמלול לקבצים מוקלטים, מפודקאסטים ארוכים ועד פגישות עם כמה דוברים.",
+  "highlights": [
+    "עד 8 שעות בהקלטה, חותמות זמן ברמת מילה ותיוג עד 8 דוברים בהקלטות קצרות מ-15 דקות.",
+    "93 שפות ועד 1,000 מונחים מותאמים. עברית (he-IL) מסומנת ניסיונית בתיעוד Google Cloud. המדד אינו מדד ייעודי לעברית."
+  ],
+  "performance": [
+    "Artificial Analysis, מדידה עצמאית: במדד AA-WER v2.2 לתמלול קבצים, 2.18% שגיאות מילים לעומת 2.60% ב-Gemini 3.5 Transcribe."
+  ],
+  "availability": [
+    "מודל ענן סגור דרך Gemini API ו-Google AI Studio; זמין גם ב-Gemini for business. אין משקולות פומביות או GGUF מאומת; לא נמצאה תמיכה מקומית ב-llama.cpp, ב-LM Studio או ב-Ollama."
+  ],
+  "tags": [],
+  "links": [
+    {
+      "label": "הכרזה",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "label": "כרטיס מודל",
+      "url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/"
+    },
+    {
+      "label": "תיעוד API ושפות",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1"
+    },
+    {
+      "label": "Artificial Analysis - תמלול קבצים",
+      "url": "https://artificialanalysis.ai/speech-to-text/non-streaming"
+    }
+  ],
+  "benchmarks": [
+    {
+      "title": "דיוק בתמלול קבצים",
+      "sourceLabel": "Artificial Analysis - בדיקה עצמאית",
+      "sourceUrl": "https://artificialanalysis.ai/speech-to-text/non-streaming",
+      "note": "AA-WER v2.2, בדיקה ב-11.12.2026. שגיאות מילים על כ-8 שעות אודיו משלושה מאגרים; המדד אינו מבחן עברית.",
+      "max": 5,
+      "unit": "% WER",
+      "variants": [
+        "Gemini Transcribe 1",
+        "Gemini 3.5 Transcribe"
+      ],
+      "metrics": [
+        {
+          "name": "שיעור שגיאות מילים (נמוך עדיף)",
+          "scores": [
+            2.18,
+            2.6
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "google-gemini-transcribe-live-1",
+  "company": "Google DeepMind",
+  "name": "Gemini Transcribe Live 1",
+  "releasedAt": "2026-12-10T17:00:00Z",
+  "description": "מודל תמלול בזמן אמת לסוכני קול ולשיחות טלפון, כולל קלט טלפוניה ב-8kHz.",
+  "highlights": [
+    "88 שפות, זיהוי רצפים אלפאנומריים ועד 1,000 מונחים מותאמים. עברית (he-IL) מסומנת ניסיונית בתיעוד Google Cloud. המדד אינו מדד ייעודי לעברית.",
+    "כל חיבור נתמך עד 10 דקות; לשיחות ארוכות יותר ניתן לחדש את הסשן."
+  ],
+  "performance": [
+    "Artificial Analysis, מדידה עצמאית של תמלול סופי בסטרימינג: 2.58% שגיאות מילים לעומת 4.00% ב-Gemini 3.5 Transcribe Live. זה אינו מדד השהיה או WER של טקסט חלקי."
+  ],
+  "availability": [
+    "מודל ענן סגור דרך Gemini API ו-Google AI Studio; זמין גם ב-Gemini for business. אין משקולות פומביות או GGUF מאומת; לא נמצאה תמיכה מקומית ב-llama.cpp, ב-LM Studio או ב-Ollama."
+  ],
+  "tags": [
+    "agents"
+  ],
+  "links": [
+    {
+      "label": "הכרזה",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "label": "תיעוד סטרימינג ושפות",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1"
+    },
+    {
+      "label": "Artificial Analysis - תמלול חי",
+      "url": "https://artificialanalysis.ai/speech-to-text/streaming"
+    }
+  ],
+  "benchmarks": [
+    {
+      "title": "דיוק בתמלול חי",
+      "sourceLabel": "Artificial Analysis - בדיקה עצמאית",
+      "sourceUrl": "https://artificialanalysis.ai/speech-to-text/streaming",
+      "note": "AA-WER Streaming Index לתוצאה הסופית, נבדק ב-11.12.2026. משקל של 50% ל-AA-AgentTalk ו-25% לכל אחד מ-VoxPopuli ו-Earnings22. זה אינו מדד עברית.",
+      "max": 5,
+      "unit": "% WER",
+      "variants": [
+        "Gemini Transcribe Live 1",
+        "Gemini 3.5 Transcribe Live"
+      ],
+      "metrics": [
+        {
+          "name": "שיעור שגיאות מילים (נמוך עדיף)",
+          "scores": [
+            2.58,
+            4
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "sensenova-realita-v1-0-public-runtime",
+  "company": "SenseTime / SenseNova",
+  "name": "SenseNova-Realita V1.0 - קוד הרצה וגרסאות דחוסות",
+  "releasedAt": "2026-12-10",
+  "description": "עדכון זמינות, לא מודל בסיס חדש: SenseNova פרסמה את קוד ההרצה לדגם שמנפיש דמות מתמונת ייחוס באמצעות שמע או טקסט, עם גרסאות FP8 ו-GGUF דרך LightX2V.",
+  "highlights": [
+    "וידאו ושמע בסטרימינג; אפשר לשנות הוראות תנועה אחת ל-17 פריימים, כ-0.71 שניות ב-24fps."
+  ],
+  "performance": [
+    "בדיקת LightX2V במצב יציב ולא מקוון: גרסת FP8 ב-544p על ארבעה RTX 5090 הגיעה ל-27.35fps במצב שמע לווידאו ול-27.77fps במצב המשלב יצירת שמע. אלו לא מדדי השהיה ולא מדידות GGUF. לא נמצא מבחן לדגם המדויק ב-Artificial Analysis."
+  ],
+  "availability": [
+    "קוד Apache 2.0; משקולות כפופות לרישיון MiniMax H3 Community. הרצה מקומית ב-Linux עם CUDA; תצורת ברירת המחדל של הקוד המקורי משתמשת בארבעה כרטיסי NVIDIA Hopper. קובצי GGUF אומתו ל-LightX2V; לא אומתה תאימות ל-llama.cpp, LM Studio או Ollama."
+  ],
+  "tags": [
+    "gguf",
+    "local"
+  ],
+  "links": [
+    {
+      "label": "כרטיס מודל ונתוני בדיקה",
+      "url": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0"
+    },
+    {
+      "label": "קוד הרצה",
+      "url": "https://github.com/OpenSenseNova/SenseNova-Realita"
+    },
+    {
+      "label": "GGUF ל-LightX2V",
+      "url": "https://huggingface.co/lightx2v/SenseNova-Realita-V1.0-GGUF"
+    }
+  ],
+  "benchmarks": [
+    {
+      "title": "קצב הפקה ב-544p",
+      "sourceLabel": "LightX2V - מדידות של מפתחי מנוע ההרצה",
+      "sourceUrl": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
+      "note": "תפוקה במצב יציב, לא מקוון, 4× RTX 5090, דגם FP8. זהו קצב יצירת פריימים, לא השהיה ולא מדידת GGUF.",
+      "max": 32,
+      "unit": "fps",
+      "variants": [
+        "RefA2V",
+        "RefA2VA"
+      ],
+      "metrics": [
+        {
+          "name": "פריימים לשנייה (גבוה עדיף)",
+          "scores": [
+            27.35,
+            27.77
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "gradium-phonon-40m-ten-languages",
+  "company": "Gradium",
+  "name": "Phonon 40M - עשרה מודלי שפה חדשים",
+  "releasedAt": "2026-12-10",
+  "description": "עשרה צ׳קפוינטים מקומיים להקראת טקסט, המרחיבים את Phonon מ-5 ל-15 שפות.",
+  "highlights": [
+    "ערבית, הולנדית, פינית, הינדי, איטלקית, יפנית, קוריאנית, נורווגית, פולנית ושוודית. מודל 40M וקול ברירת מחדל לכל שפה. לא נוספה עברית."
+  ],
+  "performance": [
+    "בדיקת Gradium: ב-9 מהשפות קיבל Phonon בין 78% ל-97% מהקולות בהשוואות האזנה עיוורות מול מתחרה מקומי נבחר; בנורווגית קיבל 61% מול OmniVoice. זו העדפת מאזינים, לא שיעור דיוק.",
+    "במדידת המפרסם על ליבת CPU אחת של Apple M5 Pro: כ-35× זמן אמת וכ-5ms עד תחילת שמע. לא נמצא מדד Artificial Analysis מזוהה לעשרת הצ׳קפוינטים."
+  ],
+  "availability": [
+    "משקולות CC BY-NC 4.0 לשימוש לא מסחרי; Transformers ו-ptts, כולל הרצה מקומית על CPU. אומתו קובצי Q8 ו-Q4K GGUF רשמיים לכל עשר השפות ל-ptts; לא אומתה תאימות ל-llama.cpp, LM Studio או Ollama."
+  ],
+  "tags": [
+    "gguf",
+    "local"
+  ],
+  "links": [
+    {
+      "label": "הכרזה ומבחנים",
+      "url": "https://huggingface.co/blog/phonon-15-languages"
+    },
+    {
+      "label": "הורדת עשרת המודלים",
+      "url": "https://huggingface.co/collections/gradium/phonon"
+    },
+    {
+      "label": "מנוע ptts",
+      "url": "https://github.com/gradium-ai/xn-ptts"
+    }
+  ]
+},
+{
+  "id": "tether-qvac-transcribepsy2",
+  "company": "Tether AI Research",
+  "name": "QVAC TranscribePsy2 0.6B / 250M-EU-sub",
+  "releasedAt": "2026-12-10",
+  "description": "דור שני של משפחת תמלול מקומית, עם משקולות להורדה ושתי גרסאות למחשבים ולטלפונים.",
+  "highlights": [
+    "0.6B: ‏627M פרמטרים ו-25 שפות אירופיות, עם מצב מילולי או תמלול מנוקה. 250M-EU-sub: ‏254M פרמטרים ושמונה שפות. עברית אינה ברשימה."
+  ],
+  "performance": [
+    "בדיקת Tether בפרוטוקול Open ASR Leaderboard עם NeMo ו-beam 4: לדגם 0.6B נמדדו 5.46% WER באנגלית ו-4.39% במבחן הרב-לשוני; לדגם 250M נמדדו 7.26% ו-4.89%. אלה לא מדידות GGUF; לא נמצא דירוג Artificial Analysis לגרסאות האלה."
+  ],
+  "availability": [
+    "משקולות Apache 2.0; המפרסם מייעד אותן למחקר ולחינוך. מקומי דרך NeMo/PyTorch או TensorRT ב-NVIDIA ו-GGUF רשמי דרך qvac-fabric-speech.cpp למחשבים וטלפונים; לא אומתה התאמה ל-llama.cpp הרגיל, LM Studio או Ollama."
+  ],
+  "tags": [
+    "open",
+    "gguf",
+    "local"
+  ],
+  "links": [
+    {
+      "label": "כרטיסי מודל וקובצי GGUF",
+      "url": "https://huggingface.co/collections/qvac/transcribepsy2"
+    },
+    {
+      "label": "הכרזה וטבלת ביצועים",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+    },
+    {
+      "label": "מנוע GGUF",
+      "url": "https://github.com/tetherto/qvac-fabric-speech.cpp"
+    }
+  ],
+  "benchmarks": [
+    {
+      "title": "דיוק בתמלול - דגמי הבסיס",
+      "sourceLabel": "Tether AI Research - נתוני המפרסם",
+      "sourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2#on-gpus-through-fast-gpu-asr",
+      "note": "פרוטוקול Open ASR Leaderboard לפי גרסת 2 בדצמבר; NeMo עם beam 4. לא תוצאות GGUF. נמוך עדיף.",
+      "max": 10,
+      "unit": "% WER",
+      "variants": [
+        "0.6B",
+        "250M-EU-sub"
+      ],
+      "metrics": [
+        {
+          "name": "אנגלית",
+          "scores": [
+            5.46,
+            7.26
+          ]
+        },
+        {
+          "name": "רב-לשוני",
+          "scores": [
+            4.39,
+            4.89
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
     "id": "bfl-flux-3-1-video",
     "company": "Black Forest Labs",
     "name": "FLUX 3.1 Video (Fast / Quality)",
@@ -1332,7 +1605,56 @@
 <script id="news-data" type="application/json">
 <!-- NEWS:START -->
 [
-  {
+{
+  "id": "anthropic-dec-2026-risk-updates",
+  "date": "2026-12-10",
+  "category": "safety",
+  "status": "דוחות סיכון של החברה",
+  "title": "Anthropic מעדכנת את הערכת הסיכון של המודלים הפנימיים שלה",
+  "summary": "החברה פרסמה עדכונים על האצת מחקר ופיתוח בעזרת AI ועל הסיכונים הכרוכים בכך. לפי הערכתה, Model 7 הפנימי חצה סף במסגרת מדיניות ההרחבה האחראית שלה.",
+  "impact": "זו הערכה פנימית בתנאי המחקר של Anthropic, לא השקה לציבור או הוכחה שהמערכת יכולה להחליף צוות מחקר.",
+  "links": [
+    {
+      "label": "מדיניות Anthropic ודוחות הסיכון",
+      "url": "https://www.anthropic.com/responsible-scaling-policy"
+    },
+    {
+      "label": "דוח המחקר והפיתוח",
+      "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf"
+    }
+  ]
+},
+{
+  "id": "anthropic-your-thoughts-on-ai-2026",
+  "date": "2026-12-10",
+  "category": "society",
+  "status": "מחקר תצפיתי ומאגר ציבורי",
+  "title": "Anthropic פרסמה ניתוח של כ-490 אלף ראיונות על AI",
+  "summary": "הניתוח סיכם ראיונות עם 490,074 משתתפים מ-180 מדינות. 187,098 ראיונות פורסמו בהסכמת המרואיינים.",
+  "impact": "במדינות בעלות הכנסה גבוהה המשתתפים ביקשו יותר בטיחות; במדינות בעלות הכנסה נמוכה בלטה בקשת נגישות. זה מדגם של משתמשי Claude שבחרו להשתתף, לא מדגם מייצג.",
+  "links": [
+    {
+      "label": "ניתוח ומתודולוגיה",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+    }
+  ]
+},
+{
+  "id": "amd-kria-robotics-ordering-2026-12-10",
+  "date": "2026-12-10",
+  "category": "robotics",
+  "status": "פתוח להזמנה לפי AMD",
+  "title": "AMD פתחה הזמנות לערכת הפיתוח Kria AI Robotics",
+  "summary": "ערכת הפיתוח משלבת Ryzen AI Embedded X199, זיכרון משותף של 128GB וממשקי תקשורת למצלמות ולחיישני רובוטים.",
+  "impact": "היא מאפשרת לפתח על אותה חומרה עיבוד AI וחיבור לחיישנים. נתון עד 50 TOPS הוא מפרט ה-NPU של AMD, לא תוצאת מבחן של יישום רובוטי.",
+  "links": [
+    {
+      "label": "הכרזת AMD",
+      "url": "https://www.amd.com/en/blogs/2026/order-the-amd-kria-ai-robotics-developer-platform-now.html"
+    }
+  ]
+},
+{
     "id": "nvidia-delayed-10q-2026-12-09",
     "date": "2026-12-09",
     "category": "industry",
