@@ -4,6 +4,230 @@
 <!-- MODELS:START -->
 [
 {
+  "id": "openai-gpt-6-3-astra",
+  "company": "OpenAI",
+  "name": "GPT-6.3 Astra",
+  "releasedAt": "2026-12-11",
+  "description": "מודל הדגל החדש של OpenAI מנתח תנועה וקול בווידאו, ומוסיף מצב עבודה ממושך למשימות מורכבות ב-Codex וב-Responses API.",
+  "highlights": [
+    "קליטת אודיו ותמונות; ניתוח וידאו ב-Responses API דרך כלי ייעודי. הפלט הוא טקסט.",
+    "חלון הקשר של 1.05 מיליון טוקנים; עד 922 אלף טוקני קלט ועד 128 אלף פלט.",
+    "Persistent הוא מצב נפרד מחמש רמות ההסקה low, medium, high, xhigh ו-max."
+  ],
+  "performance": [
+    "Artificial Analysis, בדיקה עצמאית: 64 נקודות ב-Intelligence Index v5.0.2 ב-Max, מול 62 ל-GPT-6.2 Astra ב-Max. ממוצע זמן למשימה: 11.7 מול 18.0 דקות; העלות הממוצעת עלתה מ-$4.00 ל-$6.13.",
+    "במבחן המתמטיקה הפנימי של OpenAI, עם עד 24 שעות לבעיה, Persistent קיבל 78.5% מול 67.3% ב-Max. תקציב עבודה שונה, לא השוואה באותו זמן."
+  ],
+  "availability": [
+    "מודל סגור. הפצה הדרגתית ב-ChatGPT וב-Codex למנויי Plus, Pro, Business, Edu ו-Enterprise; ב-API כמזהה gpt-6.3-astra.",
+    "תעריף Standard עד 272 אלף טוקני קלט: $8 לקלט, $0.40 לקלט שמור ו-$40 לפלט למיליון טוקנים. מעבר לכך חל תעריף הקשר ארוך.",
+    "לא פורסמו משקולות; אין GGUF מאומת או תמיכה מקומית ב-llama.cpp, ב-LM Studio או ב-Ollama."
+  ],
+  "tags": [
+    "vision",
+    "agents"
+  ],
+  "links": [
+    {
+      "label": "הכרזה רשמית",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "label": "תיעוד API",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    },
+    {
+      "label": "Artificial Analysis - GPT-6.3",
+      "url": "https://artificialanalysis.ai/models/gpt-6-3-astra"
+    },
+    {
+      "label": "Artificial Analysis - GPT-6.2",
+      "url": "https://artificialanalysis.ai/models/gpt-6-2-astra"
+    }
+  ],
+  "benchmarks": [
+    {
+      "title": "GPT-6.3 Astra מול GPT-6.2 Astra ב-Max",
+      "sourceLabel": "Artificial Analysis - בדיקה עצמאית",
+      "sourceUrl": "https://artificialanalysis.ai/models/gpt-6-3-astra#intelligence",
+      "reference": {
+        "label": "מדידת GPT-6.2 Astra",
+        "url": "https://artificialanalysis.ai/models/gpt-6-2-astra"
+      },
+      "note": "Intelligence Index v5.0.2, שני הדגמים ב-Max דרך OpenAI API. נבדק ב-12 בדצמבר 2026. נקודות מדד, לא אחוזים; התרשים אינו כולל Persistent.",
+      "unit": "נקודות מדד",
+      "max": 70,
+      "variants": [
+        "GPT-6.3 Astra (Max)",
+        "GPT-6.2 Astra (Max)"
+      ],
+      "metrics": [
+        {
+          "name": "Intelligence Index v5.0.2",
+          "scores": [
+            64,
+            62
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "ukisai-swift-qwen4-35b-a3b-release",
+  "company": "UkisAI",
+  "name": "Swift Qwen4-35B-A3B",
+  "releasedAt": "2026-12-11",
+  "description": "התאמה קהילתית של Qwen4-35B-A3B שמטרתה לקצר את ההסקה במטלות קוד וסוכנים. זה עדכון של נגזרת, לא מודל בסיס חדש של Alibaba.",
+  "highlights": [
+    "אותה ארכיטקטורת MoE: ‏35B פרמטרים, כ-3B פעילים לטוקן, ולצדם טבלת n-gram של כ-20.5B פרמטרים.",
+    "ב-11 בדצמבר עודכנו קובצי המשקולות, והועלו גם קוונטיזציות GSQ-RCO עם מקרן תמונה נפרד."
+  ],
+  "performance": [
+    "בדיקת המפרסם ב-BF16 וב-xhigh: ‏77.12% בקירוב מול 70.11% ל-Qwen הבסיסי ב-Terminal-Bench 2.1, עם 54.2% פחות טוקני חשיבה בחציון. ב-DeepSWE v1.1: ‏53.39% מול 52.21%.",
+    "המדידות נערכו בהקשר של 262,144 טוקנים ובהגבלות שקבע המפרסם; אינן מייצגות GGUF או בדיקה עצמאית. לא נמצא מבחן Artificial Analysis לנגזרת."
+  ],
+  "availability": [
+    "משקולות BF16 וגרסאות GGUF ברישיון Apache 2.0. ההורדה לראייה כוללת מקרן נפרד; נפח הקבצים ורכיבי הזיכרון תלוי בקוונטיזציה ובטבלת ה-n-gram.",
+    "יש GGUF רגיל ב-18 דרגות, וכן ארבע דרגות GSQ-RCO: ‏IQ2_S, Q2_K_XL, IQ3_XXS, IQ3_S.",
+    "הקבצים מיועדים ל-llama.cpp; המפרסם מתעד טעינת GSQ-RCO ב-LM Studio. לא אומתה תמיכה של Ollama בגרסה הזאת או ראייה מלאה ב-LM Studio."
+  ],
+  "tags": [
+    "open",
+    "gguf",
+    "local",
+    "vision",
+    "agents"
+  ],
+  "links": [
+    {
+      "label": "כרטיס המודל, משקולות ומדדים",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
+    },
+    {
+      "label": "GGUF רגיל",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GGUF"
+    },
+    {
+      "label": "GSQ-RCO GGUF",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF"
+    },
+    {
+      "label": "פרוטוקולי ההערכה",
+      "url": "https://github.com/UkisAI/Benchmark_configs"
+    }
+  ],
+  "benchmarks": [
+    {
+      "title": "Swift מול Qwen4 הבסיסי - BF16",
+      "sourceLabel": "UkisAI - בדיקת המפרסם",
+      "sourceUrl": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "note": "vLLM, ‏BF16, ‏xhigh, הקשר 262,144 לשני המודלים. ב-Terminal-Bench תקציב 200,000 טוקנים לניסיון, 5 ניסיונות למשימה; ב-DeepSWE ‏3 ניסיונות למשימה ומגבלות הסוכן. לא ציוני GGUF.",
+      "unit": "%",
+      "max": 100,
+      "variants": [
+        "Swift Qwen4-35B-A3B",
+        "Qwen4-35B-A3B"
+      ],
+      "metrics": [
+        {
+          "name": "Terminal-Bench 2.1",
+          "scores": [
+            77.12,
+            70.11
+          ]
+        },
+        {
+          "name": "DeepSWE v1.1",
+          "scores": [
+            53.39,
+            52.21
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
+  "id": "kakao-kanana-2-o-1-3b",
+  "company": "Kakao",
+  "name": "Kanana-2-o-1.3b",
+  "releasedAt": "2026-12-11",
+  "description": "מודל מקומי קומפקטי עם כ-1.53 מיליארד פרמטרים כולל מקודדי הראייה והשמע. מקבל טקסט, תמונה ואודיו ומחזיר טקסט, עם הערכה בקוריאנית ובאנגלית. הכרטיס הרשמי מתארך את ההשקה ל-11 בדצמבר; היסטוריית המאגר מתעדת העלאת משקולות ב-10 בדצמבר UTC.",
+  "highlights": [
+    "תמלול ותרגום בזמן אמת בין קוריאנית לאנגלית, תמלול עד שבעה דוברים בהקלטות עד 20 דקות, וקריאות לכלים גם מבקשות קוליות.",
+    "שלושה צ'קפוינטים רשמיים: BF16, ‏W4A16 ומודל עזר DFlash2 עם כ-259 מיליון פרמטרים לפענוח ספקולטיבי."
+  ],
+  "performance": [
+    "בדיקת Kakao באותה סביבת הערכה מול LFM3-Omni-2B: ‏36.67 מול 26.67 ב-IFBench, אבל 10.13 מול 14.50 ב-BFCL-v3 Multi-turn. התוצאות אינן מדידה של גרסת W4A16 או GGUF.",
+    "לא נמצא מבחן של Artificial Analysis לגרסה המדויקת."
+  ],
+  "availability": [
+    "משקולות זמינות לפי Kanana Open License. מכירת גישה מרחוק או הפצה מסחרית בתרחישים מסוימים דורשות רישיון נפרד.",
+    "הרצה עצמית על GPU באמצעות vLLM 0.34.0 והתוסף של Kakao. אין אימות לתמיכת עברית.",
+    "יש GGUF קהילתי לטקסט בלבד של Xylolabs; המפרסם בדק Q4_K_M ב-llama.cpp b13072 ומעלה. לא אומתה תמיכה ב-LM Studio או ב-Ollama, ולא אומתו ראייה ושמע בייצוא הזה."
+  ],
+  "tags": [
+    "open",
+    "gguf",
+    "local",
+    "vision",
+    "agents"
+  ],
+  "links": [
+    {
+      "label": "כרטיס המודל והמשקולות",
+      "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b"
+    },
+    {
+      "label": "W4A16",
+      "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b/tree/w4a16"
+    },
+    {
+      "label": "DFlash2",
+      "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b/tree/dflash2"
+    },
+    {
+      "label": "GGUF לטקסט בלבד",
+      "url": "https://huggingface.co/Xylolabs/kanana-2-o-1.3b-GGUF"
+    },
+    {
+      "label": "הרישיון",
+      "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b/blob/main/LICENSE"
+    }
+  ],
+  "benchmarks": [
+    {
+      "title": "Kanana מול LFM3 - יתרון ב-IFBench, לא בקריאות רב-שלביות",
+      "sourceLabel": "Kakao - בדיקת יצרן",
+      "sourceUrl": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b#benchmark-details",
+      "note": "הצ'קפוינט הראשי ולא הקוונטיזציות. שני המודלים באותה סביבת NeMo-Skills של Kakao ובהגדרות ברירת המחדל שלהם; ללא כוונון ייעודי למדד.",
+      "unit": "נקודות מתוך 100",
+      "max": 100,
+      "variants": [
+        "Kanana-2-o-1.3b",
+        "LFM3-Omni-2B"
+      ],
+      "metrics": [
+        {
+          "name": "IFBench",
+          "scores": [
+            36.67,
+            26.67
+          ]
+        },
+        {
+          "name": "BFCL-v3 Multi-turn",
+          "scores": [
+            10.13,
+            14.5
+          ]
+        }
+      ]
+    }
+  ]
+},
+{
   "id": "google-gemini-transcribe-1",
   "company": "Google DeepMind",
   "name": "Gemini Transcribe 1",
@@ -1605,6 +1829,55 @@
 <script id="news-data" type="application/json">
 <!-- NEWS:START -->
 [
+{
+  "id": "openai-api-gpt-5-o3-shutdown-2026-12-11",
+  "date": "2026-12-11",
+  "category": "products",
+  "status": "מועד השבתה מתועד",
+  "title": "OpenAI: הגיע מועד סיום השירות של GPT-5 ו-o3 ב-API",
+  "summary": "11 בדצמבר הוא מועד ההשבתה המתועד של GPT-5, Mini, Nano ו-Pro ושל o3 ו-o3-pro ב-API. ההודעה המקורית ניתנה ביוני.",
+  "impact": "אינטגרציות שמצביעות למזהים הישנים צריכות לעבור לחלופה המתאימה. OpenAI מפנה בעיקר ל-GPT-6.2 Sol ולדגמים קלים יותר, לפי המזהה; לא כל החלופות זמינות באותם ממשקים.",
+  "links": [
+    {
+      "label": "טבלת ההשבתות והחלופות",
+      "url": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations"
+    }
+  ]
+},
+{
+  "id": "google-ai-retinopathy-million-screenings-2026-12-11",
+  "date": "2026-12-11",
+  "category": "society",
+  "status": "דיווח שימוש מצטבר",
+  "title": "Google מדווחת על יותר ממיליון בדיקות סקר עיניים בסיוע AI",
+  "summary": "לפי Google Research, שותפים השתמשו במודל שניתן ברישיון לבדיקות סקר לרטינופתיה סוכרתית במאות מרפאות בהודו, בתאילנד ובאוסטרליה.",
+  "impact": "זהו נתון אימוץ מצטבר, לא השקת מודל חדש, לא מספר אבחנות ולא מדד לדיוק בפועל בכל מרפאה.",
+  "links": [
+    {
+      "label": "דיווח Google Research",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"
+    }
+  ]
+},
+{
+  "id": "pyrua-coder-1-0-research-2026-12-11",
+  "date": "2026-12-11",
+  "category": "robotics",
+  "status": "מאמר מחקר; לא שחרור משקולות מאומת",
+  "title": "PyRUA-Coder 1.0: מחקר על סוכן רובוטי שלומד בסימולציה",
+  "summary": "חוקרי הפרויקט הציגו סוכן בן 27 מיליארד פרמטרים שפועל באמצעות קוד. במבחן הסימולציה RoboTwin 2.0 המחברים דיווחו על 57.1% הצלחה.",
+  "impact": "הוצגה גם הדגמה על רובוט פיזי, אבל הציון הוא מסימולציה. מאמר פומבי אינו הוכחה לזמינות של המשקולות.",
+  "links": [
+    {
+      "label": "מאמר החוקרים",
+      "url": "https://arxiv.org/abs/2612.17172"
+    },
+    {
+      "label": "רשומת הפרסום ב-Hugging Face",
+      "url": "https://huggingface.co/papers/2612.17172"
+    }
+  ]
+},
 {
   "id": "anthropic-dec-2026-risk-updates",
   "date": "2026-12-10",
